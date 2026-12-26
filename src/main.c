@@ -1,4 +1,5 @@
 #include "utils.h"
+#include "deadlock.h"
 #include <string.h>
 #include <unistd.h>
 
@@ -39,8 +40,24 @@ int main(int argc, char *argv[])
     sistem.baslangic_ms = simdiki_zaman_ms();
     sistem.durdur = 0;
 
-    sistem_log(&sistem, "Sistem baslatildi (dosya: %s, sure: %d sn, tampon: %d, thread: %d)",
-               config_yolu, sistem.calisma_suresi_sn, sistem.tampon_sayisi, sistem.is_parcacigi_sayisi);
+    sistem_log(&sistem, "Sistem baslatildi (dosya: %s, sure: %d sn, tampon: %d, thread: %d, ters_kilit: %s)",
+               config_yolu, sistem.calisma_suresi_sn, sistem.tampon_sayisi,
+               sistem.is_parcacigi_sayisi, sistem.ters_kilit_modu ? "ACIK" : "KAPALI");
+
+    // Kilitlenme (deadlock) izleyici yapisini ve arka plan thread'ini baslat
+    KilitlenmeIzleyici izleyici;
+    kilitlenme_izleyici_baslat(&izleyici, &sistem);
+
+    pthread_t izleyici_thread;
+    int izleyici_olusturuldu = 0;
+    if (pthread_create(&izleyici_thread, NULL, kilitlenme_izle_thread, &izleyici) == 0)
+    {
+        izleyici_olusturuldu = 1;
+    }
+    else
+    {
+        sistem_log(&sistem, "[HATA] Kilitlenme izleyici is parcacigi olusturulamadi");
+    }
 
     // Tum uretici ve tuketici is parcaciklarini olusturup baslat
     pthread_t threadler[MAX_IS_PARCACIGI];
@@ -97,10 +114,17 @@ int main(int argc, char *argv[])
         }
     }
 
+    // Kilitlenme izleyici thread'inin sonlanmasini bekle
+    if (izleyici_olusturuldu)
+    {
+        pthread_join(izleyici_thread, NULL);
+    }
+
     // Olculen performans metriklerini ekrana yazdir
     metrik_yazdir(&sistem);
 
-    // Ayrilan tampon belleklerini ve kilitleri temizle
+    // Kilitlenme izleyiciyi ve tampon kaynaklarini temizle
+    kilitlenme_izleyici_temizle(&izleyici);
     for (int i = 0; i < sistem.tampon_sayisi; i++)
     {
         tampon_temizle(&sistem.tamponlar[i]);

@@ -1,6 +1,7 @@
 A[5]
 B[5]
 t:60
+DEADLOCK_TEST
 // Deney 3: Kasitli deadlock (zit sirada kilit alma senaryosu)
 P1>A
 P2>A

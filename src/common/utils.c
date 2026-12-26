@@ -1,4 +1,7 @@
+#define _POSIX_C_SOURCE 200809L
+
 #include "utils.h"
+#include "deadlock.h"
 #include <ctype.h>
 #include <errno.h>
 #include <stdarg.h>
@@ -276,12 +279,21 @@ static struct timespec bekleme_zamani_olustur(int ek_ms)
 // Tampon doluysa yer acilana kadar bekler; calisma suresi dolarsa -1 dondurur.
 int tampon_ekle(SistemDurumu *sistem, SinirliTampon *tampon, int veri, const char *kimlik, int thread_idx)
 {
-    (void)thread_idx;
+    int tampon_idx = tampon_indeks_bul(sistem, tampon->ad);
+    if (g_izleyici != NULL && tampon_idx >= 0)
+    {
+        kaynak_bekleme_bildir(g_izleyici, thread_idx, tampon_idx);
+    }
 
     // Mutex kilidini alirken gecen bekleme suresini olcup metriklere ekle
     double kilit_bas = simdiki_zaman_ms();
     pthread_mutex_lock(&tampon->kilit);
     double kilit_bekleme = simdiki_zaman_ms() - kilit_bas;
+
+    if (g_izleyici != NULL && tampon_idx >= 0)
+    {
+        kaynak_alindi_bildir(g_izleyici, thread_idx, tampon_idx);
+    }
 
     pthread_mutex_lock(&sistem->metrikler.kilit);
     sistem->metrikler.toplam_bekleme_ms += kilit_bekleme;
@@ -296,8 +308,16 @@ int tampon_ekle(SistemDurumu *sistem, SinirliTampon *tampon, int veri, const cha
         double bloke_bas = simdiki_zaman_ms();
         while (tampon->adet == tampon->kapasite && !sistem->durdur)
         {
+            if (g_izleyici != NULL && tampon_idx >= 0)
+            {
+                kaynak_birakildi_bildir(g_izleyici, thread_idx, tampon_idx);
+            }
             struct timespec sinir = bekleme_zamani_olustur(100);
             pthread_cond_timedwait(&tampon->dolu_degil, &tampon->kilit, &sinir);
+            if (g_izleyici != NULL && tampon_idx >= 0)
+            {
+                kaynak_alindi_bildir(g_izleyici, thread_idx, tampon_idx);
+            }
         }
         double bloke_sure = simdiki_zaman_ms() - bloke_bas;
 
@@ -311,6 +331,10 @@ int tampon_ekle(SistemDurumu *sistem, SinirliTampon *tampon, int veri, const cha
     if (sistem->durdur)
     {
         sistem_log(sistem, "Is parcacigi %s, %s tampon kilidini birakti", kimlik, tampon->ad);
+        if (g_izleyici != NULL && tampon_idx >= 0)
+        {
+            kaynak_birakildi_bildir(g_izleyici, thread_idx, tampon_idx);
+        }
         pthread_mutex_unlock(&tampon->kilit);
         return -1;
     }
@@ -326,6 +350,10 @@ int tampon_ekle(SistemDurumu *sistem, SinirliTampon *tampon, int veri, const cha
     // Veri bekleyen tuketici varsa uyandir ve kilidi birak
     pthread_cond_signal(&tampon->bos_degil);
     sistem_log(sistem, "Is parcacigi %s, %s tampon kilidini birakti", kimlik, tampon->ad);
+    if (g_izleyici != NULL && tampon_idx >= 0)
+    {
+        kaynak_birakildi_bildir(g_izleyici, thread_idx, tampon_idx);
+    }
     pthread_mutex_unlock(&tampon->kilit);
     return 0;
 }
@@ -334,12 +362,21 @@ int tampon_ekle(SistemDurumu *sistem, SinirliTampon *tampon, int veri, const cha
 // Tampon bossa yeni veri gelene kadar bekler; calisma suresi dolarsa -1 dondurur.
 int tampon_cikar(SistemDurumu *sistem, SinirliTampon *tampon, int *veri, const char *kimlik, int thread_idx)
 {
-    (void)thread_idx;
+    int tampon_idx = tampon_indeks_bul(sistem, tampon->ad);
+    if (g_izleyici != NULL && tampon_idx >= 0)
+    {
+        kaynak_bekleme_bildir(g_izleyici, thread_idx, tampon_idx);
+    }
 
     // Mutex kilidini alirken gecen bekleme suresini olcup metriklere ekle
     double kilit_bas = simdiki_zaman_ms();
     pthread_mutex_lock(&tampon->kilit);
     double kilit_bekleme = simdiki_zaman_ms() - kilit_bas;
+
+    if (g_izleyici != NULL && tampon_idx >= 0)
+    {
+        kaynak_alindi_bildir(g_izleyici, thread_idx, tampon_idx);
+    }
 
     pthread_mutex_lock(&sistem->metrikler.kilit);
     sistem->metrikler.toplam_bekleme_ms += kilit_bekleme;
@@ -354,8 +391,16 @@ int tampon_cikar(SistemDurumu *sistem, SinirliTampon *tampon, int *veri, const c
         double bloke_bas = simdiki_zaman_ms();
         while (tampon->adet == 0 && !sistem->durdur)
         {
+            if (g_izleyici != NULL && tampon_idx >= 0)
+            {
+                kaynak_birakildi_bildir(g_izleyici, thread_idx, tampon_idx);
+            }
             struct timespec sinir = bekleme_zamani_olustur(100);
             pthread_cond_timedwait(&tampon->bos_degil, &tampon->kilit, &sinir);
+            if (g_izleyici != NULL && tampon_idx >= 0)
+            {
+                kaynak_alindi_bildir(g_izleyici, thread_idx, tampon_idx);
+            }
         }
         double bloke_sure = simdiki_zaman_ms() - bloke_bas;
 
@@ -368,6 +413,10 @@ int tampon_cikar(SistemDurumu *sistem, SinirliTampon *tampon, int *veri, const c
     if (sistem->durdur)
     {
         sistem_log(sistem, "Is parcacigi %s, %s tampon kilidini birakti", kimlik, tampon->ad);
+        if (g_izleyici != NULL && tampon_idx >= 0)
+        {
+            kaynak_birakildi_bildir(g_izleyici, thread_idx, tampon_idx);
+        }
         pthread_mutex_unlock(&tampon->kilit);
         return -1;
     }
@@ -383,6 +432,10 @@ int tampon_cikar(SistemDurumu *sistem, SinirliTampon *tampon, int *veri, const c
     // Yer acildigini bekleyen uretici varsa uyandir ve kilidi birak
     pthread_cond_signal(&tampon->dolu_degil);
     sistem_log(sistem, "Is parcacigi %s, %s tampon kilidini birakti", kimlik, tampon->ad);
+    if (g_izleyici != NULL && tampon_idx >= 0)
+    {
+        kaynak_birakildi_bildir(g_izleyici, thread_idx, tampon_idx);
+    }
     pthread_mutex_unlock(&tampon->kilit);
     return 0;
 }
@@ -394,6 +447,7 @@ void metrik_baslat(SistemMetrikleri *metrikler)
     pthread_mutex_init(&metrikler->kilit, NULL);
 }
 
+// Deney sonunda olculen tum performans metriklerini ozet tablo olarak yazdirir.
 // Deney sonunda olculen tum performans metriklerini ozet tablo olarak yazdirir.
 void metrik_yazdir(SistemDurumu *sistem)
 {
