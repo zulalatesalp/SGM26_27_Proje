@@ -177,9 +177,9 @@ int yapilandirma_oku(const char *dosya_yolu, SistemDurumu *sistem)
                 *ilk_ok = '\0';
                 *ikinci_ok = '\0';
                 t->tur = TUR_ARA_TUKETICI;
-                strncpy(t->kaynak_tampon, satir, MAX_AD_UZUNLUGU - 1);
-                strncpy(t->kimlik, ilk_ok + 1, MAX_AD_UZUNLUGU - 1);
-                strncpy(t->hedef_tampon, ikinci_ok + 1, MAX_AD_UZUNLUGU - 1);
+                snprintf(t->kaynak_tampon, MAX_AD_UZUNLUGU, "%s", satir);
+                snprintf(t->kimlik, MAX_AD_UZUNLUGU, "%s", ilk_ok + 1);
+                snprintf(t->hedef_tampon, MAX_AD_UZUNLUGU, "%s", ikinci_ok + 1);
             }
             else
             {
@@ -190,15 +190,15 @@ int yapilandirma_oku(const char *dosya_yolu, SistemDurumu *sistem)
                 {
                     // Sol taraf tampon adiysa bu bir tuketicidir (A>C1)
                     t->tur = TUR_TUKETICI;
-                    strncpy(t->kaynak_tampon, sol, MAX_AD_UZUNLUGU - 1);
-                    strncpy(t->kimlik, sag, MAX_AD_UZUNLUGU - 1);
+                    snprintf(t->kaynak_tampon, MAX_AD_UZUNLUGU, "%s", sol);
+                    snprintf(t->kimlik, MAX_AD_UZUNLUGU, "%s", sag);
                 }
                 else
                 {
                     // Sol taraf thread kimligiyse bu bir ureticidir (P1>A)
                     t->tur = TUR_URETICI;
-                    strncpy(t->kimlik, sol, MAX_AD_UZUNLUGU - 1);
-                    strncpy(t->hedef_tampon, sag, MAX_AD_UZUNLUGU - 1);
+                    snprintf(t->kimlik, MAX_AD_UZUNLUGU, "%s", sol);
+                    snprintf(t->hedef_tampon, MAX_AD_UZUNLUGU, "%s", sag);
                 }
             }
             sistem->is_parcacigi_sayisi++;
@@ -235,7 +235,7 @@ int yapilandirma_oku(const char *dosya_yolu, SistemDurumu *sistem)
 void tampon_baslat(SinirliTampon *tampon, const char *ad, int kapasite)
 {
     memset(tampon, 0, sizeof(SinirliTampon));
-    strncpy(tampon->ad, ad, MAX_AD_UZUNLUGU - 1);
+    snprintf(tampon->ad, MAX_AD_UZUNLUGU, "%s", ad);
     tampon->kapasite = kapasite;
     tampon->veriler = (int *)calloc((size_t)kapasite, sizeof(int));
     tampon->bas = 0;
