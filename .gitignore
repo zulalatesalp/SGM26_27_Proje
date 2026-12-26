@@ -1,0 +1,6 @@
+# Derlenen calistirilabilir dosyalar ve gecici dosyalar.
+program
+*.exe
+*.o
+*.out
+.DS_Store
