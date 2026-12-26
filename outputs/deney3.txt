@@ -1,0 +1,1157 @@
+[    0.00 ms] Sistem baslatildi (dosya: configs/deney3.txt, sure: 60 sn, tampon: 2, thread: 9, ters_kilit: ACIK)
+[    0.15 ms] Kilitlenme izleyici baslatildi (kontrol araligi: 200 ms)
+[    0.16 ms] Uretici P1 basladi (hedef: A, aralik: 10 ms)
+[    0.21 ms] Is parcacigi P1, A tampon kilidini aldi
+[    0.21 ms] P1 -> A tamponuna 1001 ekledi (doluluk: 1/5)
+[    0.21 ms] Is parcacigi P1, A tampon kilidini birakti
+[    0.37 ms] Uretici P2 basladi (hedef: A, aralik: 10 ms)
+[    0.38 ms] Is parcacigi P2, A tampon kilidini aldi
+[    0.38 ms] P2 -> A tamponuna 2001 ekledi (doluluk: 2/5)
+[    0.38 ms] Is parcacigi P2, A tampon kilidini birakti
+[    0.40 ms] Uretici P3 basladi (hedef: B, aralik: 10 ms)
+[    0.40 ms] Is parcacigi P3, B tampon kilidini aldi
+[    0.40 ms] P3 -> B tamponuna 3001 ekledi (doluluk: 1/5)
+[    0.40 ms] Is parcacigi P3, B tampon kilidini birakti
+[    0.43 ms] Uretici P4 basladi (hedef: B, aralik: 10 ms)
+[    0.49 ms] Is parcacigi P4, B tampon kilidini aldi
+[    0.49 ms] P4 -> B tamponuna 4001 ekledi (doluluk: 2/5)
+[    0.49 ms] Is parcacigi P4, B tampon kilidini birakti
+[    0.50 ms] Tuketici C1 basladi (kaynak: A, aralik: 10 ms)
+[    0.50 ms] Is parcacigi C1, A tampon kilidini aldi
+[    0.50 ms] C1 <- A tamponundan 1001 tuketti (doluluk: 1/5)
+[    0.51 ms] Is parcacigi C1, A tampon kilidini birakti
+[    0.51 ms] Tuketici C2 basladi (kaynak: A, aralik: 10 ms)
+[    0.51 ms] Is parcacigi C2, A tampon kilidini aldi
+[    0.51 ms] C2 <- A tamponundan 2001 tuketti (doluluk: 0/5)
+[    0.51 ms] Is parcacigi C2, A tampon kilidini birakti
+[    0.52 ms] Tuketici C3 basladi (kaynak: B, aralik: 10 ms)
+[    0.52 ms] Is parcacigi C3, B tampon kilidini aldi
+[    0.52 ms] C3 <- B tamponundan 3001 tuketti (doluluk: 1/5)
+[    0.52 ms] Is parcacigi C3, B tampon kilidini birakti
+[    0.99 ms] Tuketici C4 basladi (kaynak: B, aralik: 10 ms)
+[    1.05 ms] Is parcacigi C4, B tampon kilidini aldi
+[    1.05 ms] C4 <- B tamponundan 4001 tuketti (doluluk: 0/5)
+[    1.05 ms] Is parcacigi C4, B tampon kilidini birakti
+[    1.07 ms] Ara tuketici C5 basladi (kaynak: B, hedef: A, aralik: 10 ms)
+[    1.07 ms] Is parcacigi C5, B tampon kilidini aldi
+[   11.01 ms] Is parcacigi C3, B tampon kilidini aldi
+[   11.04 ms] Is parcacigi C2, A tampon kilidini aldi
+[   11.05 ms] Is parcacigi C1, A tampon kilidini aldi
+[   11.06 ms] Is parcacigi P1, A tampon kilidini aldi
+[   11.06 ms] P1 -> A tamponuna 1002 ekledi (doluluk: 1/5)
+[   11.07 ms] Is parcacigi P1, A tampon kilidini birakti
+[   11.08 ms] C2 <- A tamponundan 1002 tuketti (doluluk: 0/5)
+[   11.08 ms] Is parcacigi C2, A tampon kilidini birakti
+[   11.08 ms] Is parcacigi P4, B tampon kilidini aldi
+[   11.09 ms] P4 -> B tamponuna 4002 ekledi (doluluk: 1/5)
+[   11.09 ms] Is parcacigi P4, B tampon kilidini birakti
+[   11.46 ms] C5 <- B tamponundan 4002 tuketti (doluluk: 0/5)
+[   11.47 ms] Is parcacigi C5, B tampon kilidini birakti
+[   11.48 ms] Is parcacigi C5, A tampon kilidini aldi
+[   11.48 ms] C5 -> A tamponuna 4002 ekledi (doluluk: 1/5)
+[   11.49 ms] Is parcacigi C5, A tampon kilidini birakti
+[   11.49 ms] C1 <- A tamponundan 4002 tuketti (doluluk: 0/5)
+[   11.50 ms] Is parcacigi C1, A tampon kilidini birakti
+[   11.53 ms] Is parcacigi C4, B tampon kilidini aldi
+[   11.56 ms] Is parcacigi P3, B tampon kilidini aldi
+[   11.56 ms] P3 -> B tamponuna 3002 ekledi (doluluk: 1/5)
+[   11.57 ms] Is parcacigi P2, A tampon kilidini aldi
+[   11.57 ms] P2 -> A tamponuna 2002 ekledi (doluluk: 1/5)
+[   11.57 ms] Is parcacigi P2, A tampon kilidini birakti
+[   11.59 ms] Is parcacigi P3, B tampon kilidini birakti
+[   11.60 ms] C3 <- B tamponundan 3002 tuketti (doluluk: 0/5)
+[   11.60 ms] Is parcacigi C3, B tampon kilidini birakti
+[   21.20 ms] Is parcacigi C2, A tampon kilidini aldi
+[   21.25 ms] C2 <- A tamponundan 2002 tuketti (doluluk: 0/5)
+[   21.26 ms] Is parcacigi C2, A tampon kilidini birakti
+[   21.26 ms] Is parcacigi P4, B tampon kilidini aldi
+[   21.27 ms] P4 -> B tamponuna 4003 ekledi (doluluk: 1/5)
+[   21.27 ms] Is parcacigi P4, B tampon kilidini birakti
+[   21.27 ms] Is parcacigi P1, A tampon kilidini aldi
+[   21.28 ms] P1 -> A tamponuna 1003 ekledi (doluluk: 1/5)
+[   21.28 ms] Is parcacigi P1, A tampon kilidini birakti
+[   21.31 ms] C4 <- B tamponundan 4003 tuketti (doluluk: 0/5)
+[   21.32 ms] Is parcacigi C4, B tampon kilidini birakti
+[   21.75 ms] Is parcacigi C5, B tampon kilidini aldi
+[   21.77 ms] Is parcacigi C3, B tampon kilidini aldi
+[   21.77 ms] Is parcacigi C1, A tampon kilidini aldi
+[   21.78 ms] C1 <- A tamponundan 1003 tuketti (doluluk: 0/5)
+[   21.78 ms] Is parcacigi C1, A tampon kilidini birakti
+[   21.85 ms] Is parcacigi P3, B tampon kilidini aldi
+[   21.85 ms] P3 -> B tamponuna 3003 ekledi (doluluk: 1/5)
+[   21.86 ms] Is parcacigi P3, B tampon kilidini birakti
+[   21.87 ms] Is parcacigi P2, A tampon kilidini aldi
+[   21.87 ms] P2 -> A tamponuna 2003 ekledi (doluluk: 1/5)
+[   21.87 ms] Is parcacigi P2, A tampon kilidini birakti
+[   21.88 ms] C5 <- B tamponundan 3003 tuketti (doluluk: 0/5)
+[   21.88 ms] Is parcacigi C5, B tampon kilidini birakti
+[   21.88 ms] Is parcacigi C5, A tampon kilidini aldi
+[   21.88 ms] C5 -> A tamponuna 3003 ekledi (doluluk: 2/5)
+[   21.89 ms] Is parcacigi C5, A tampon kilidini birakti
+[   31.71 ms] Is parcacigi C4, B tampon kilidini aldi
+[   32.32 ms] Is parcacigi P2, A tampon kilidini aldi
+[   32.33 ms] P2 -> A tamponuna 2004 ekledi (doluluk: 3/5)
+[   32.33 ms] Is parcacigi P2, A tampon kilidini birakti
+[   32.34 ms] Is parcacigi C5, B tampon kilidini aldi
+[   32.36 ms] Is parcacigi C2, A tampon kilidini aldi
+[   32.36 ms] C2 <- A tamponundan 2003 tuketti (doluluk: 2/5)
+[   32.36 ms] Is parcacigi C2, A tampon kilidini birakti
+[   32.46 ms] Is parcacigi P3, B tampon kilidini aldi
+[   32.46 ms] P3 -> B tamponuna 3004 ekledi (doluluk: 1/5)
+[   32.47 ms] Is parcacigi P1, A tampon kilidini aldi
+[   32.55 ms] P1 -> A tamponuna 1004 ekledi (doluluk: 3/5)
+[   32.55 ms] Is parcacigi P1, A tampon kilidini birakti
+[   32.57 ms] Is parcacigi C1, A tampon kilidini aldi
+[   32.58 ms] C1 <- A tamponundan 3003 tuketti (doluluk: 2/5)
+[   32.58 ms] Is parcacigi C1, A tampon kilidini birakti
+[   32.47 ms] Is parcacigi P3, B tampon kilidini birakti
+[   32.68 ms] C3 <- B tamponundan 3004 tuketti (doluluk: 0/5)
+[   32.68 ms] Is parcacigi C3, B tampon kilidini birakti
+[   32.69 ms] Is parcacigi P4, B tampon kilidini aldi
+[   32.70 ms] P4 -> B tamponuna 4004 ekledi (doluluk: 1/5)
+[   32.70 ms] Is parcacigi P4, B tampon kilidini birakti
+[   32.71 ms] C4 <- B tamponundan 4004 tuketti (doluluk: 0/5)
+[   32.71 ms] Is parcacigi C4, B tampon kilidini birakti
+[   42.72 ms] Is parcacigi C1, A tampon kilidini aldi
+[   42.78 ms] C1 <- A tamponundan 2004 tuketti (doluluk: 1/5)
+[   42.80 ms] Is parcacigi C1, A tampon kilidini birakti
+[   42.83 ms] Is parcacigi P2, A tampon kilidini aldi
+[   42.85 ms] P2 -> A tamponuna 2005 ekledi (doluluk: 2/5)
+[   42.87 ms] Is parcacigi P2, A tampon kilidini birakti
+[   42.89 ms] Is parcacigi C2, A tampon kilidini aldi
+[   42.90 ms] C2 <- A tamponundan 1004 tuketti (doluluk: 1/5)
+[   42.92 ms] Is parcacigi C2, A tampon kilidini birakti
+[   43.16 ms] Is parcacigi P1, A tampon kilidini aldi
+[   43.24 ms] P1 -> A tamponuna 1005 ekledi (doluluk: 2/5)
+[   43.29 ms] Is parcacigi P1, A tampon kilidini birakti
+[   44.90 ms] Is parcacigi C4, B tampon kilidini aldi
+[   45.28 ms] Is parcacigi P3, B tampon kilidini aldi
+[   45.55 ms] P3 -> B tamponuna 3005 ekledi (doluluk: 1/5)
+[   45.57 ms] Is parcacigi P3, B tampon kilidini birakti
+[   45.58 ms] Is parcacigi P4, B tampon kilidini aldi
+[   45.58 ms] P4 -> B tamponuna 4005 ekledi (doluluk: 2/5)
+[   45.58 ms] Is parcacigi P4, B tampon kilidini birakti
+[   45.68 ms] Is parcacigi C3, B tampon kilidini aldi
+[   45.69 ms] C3 <- B tamponundan 3005 tuketti (doluluk: 1/5)
+[   45.69 ms] Is parcacigi C3, B tampon kilidini birakti
+[   45.69 ms] C5 <- B tamponundan 4005 tuketti (doluluk: 0/5)
+[   45.70 ms] Is parcacigi C5, B tampon kilidini birakti
+[   45.70 ms] Is parcacigi C5, A tampon kilidini aldi
+[   45.70 ms] C5 -> A tamponuna 4005 ekledi (doluluk: 3/5)
+[   45.70 ms] Is parcacigi C5, A tampon kilidini birakti
+[   53.64 ms] Is parcacigi P2, A tampon kilidini aldi
+[   53.81 ms] P2 -> A tamponuna 2006 ekledi (doluluk: 4/5)
+[   53.82 ms] Is parcacigi P2, A tampon kilidini birakti
+[   53.84 ms] Is parcacigi C2, A tampon kilidini aldi
+[   53.84 ms] C2 <- A tamponundan 2005 tuketti (doluluk: 3/5)
+[   53.84 ms] Is parcacigi C2, A tampon kilidini birakti
+[   53.85 ms] Is parcacigi C1, A tampon kilidini aldi
+[   53.89 ms] C1 <- A tamponundan 1005 tuketti (doluluk: 2/5)
+[   53.90 ms] Is parcacigi C1, A tampon kilidini birakti
+[   54.00 ms] Is parcacigi P1, A tampon kilidini aldi
+[   54.01 ms] P1 -> A tamponuna 1006 ekledi (doluluk: 3/5)
+[   54.01 ms] Is parcacigi P1, A tampon kilidini birakti
+[   55.82 ms] Is parcacigi P4, B tampon kilidini aldi
+[   55.83 ms] P4 -> B tamponuna 4006 ekledi (doluluk: 1/5)
+[   55.84 ms] Is parcacigi P4, B tampon kilidini birakti
+[   56.03 ms] C4 <- B tamponundan 4006 tuketti (doluluk: 0/5)
+[   56.12 ms] Is parcacigi C4, B tampon kilidini birakti
+[   56.14 ms] Is parcacigi C5, B tampon kilidini aldi
+[   56.15 ms] Is parcacigi C3, B tampon kilidini aldi
+[   56.16 ms] Is parcacigi P3, B tampon kilidini aldi
+[   56.16 ms] P3 -> B tamponuna 3006 ekledi (doluluk: 1/5)
+[   56.18 ms] Is parcacigi P3, B tampon kilidini birakti
+[   56.19 ms] C5 <- B tamponundan 3006 tuketti (doluluk: 0/5)
+[   56.19 ms] Is parcacigi C5, B tampon kilidini birakti
+[   56.19 ms] Is parcacigi C5, A tampon kilidini aldi
+[   56.19 ms] C5 -> A tamponuna 3006 ekledi (doluluk: 4/5)
+[   56.19 ms] Is parcacigi C5, A tampon kilidini birakti
+[   64.60 ms] Is parcacigi C1, A tampon kilidini aldi
+[   64.66 ms] C1 <- A tamponundan 4005 tuketti (doluluk: 3/5)
+[   64.67 ms] Is parcacigi C1, A tampon kilidini birakti
+[   64.75 ms] Is parcacigi C2, A tampon kilidini aldi
+[   64.76 ms] C2 <- A tamponundan 2006 tuketti (doluluk: 2/5)
+[   64.76 ms] Is parcacigi C2, A tampon kilidini birakti
+[   64.77 ms] Is parcacigi P2, A tampon kilidini aldi
+[   64.78 ms] P2 -> A tamponuna 2007 ekledi (doluluk: 3/5)
+[   64.78 ms] Is parcacigi P2, A tampon kilidini birakti
+[   64.78 ms] Is parcacigi P1, A tampon kilidini aldi
+[   64.79 ms] P1 -> A tamponuna 1007 ekledi (doluluk: 4/5)
+[   64.79 ms] Is parcacigi P1, A tampon kilidini birakti
+[   65.89 ms] Is parcacigi P4, B tampon kilidini aldi
+[   65.93 ms] P4 -> B tamponuna 4007 ekledi (doluluk: 1/5)
+[   65.94 ms] Is parcacigi P4, B tampon kilidini birakti
+[   66.13 ms] C3 <- B tamponundan 4007 tuketti (doluluk: 0/5)
+[   66.14 ms] Is parcacigi C3, B tampon kilidini birakti
+[   66.33 ms] Is parcacigi C5, B tampon kilidini aldi
+[   66.35 ms] Is parcacigi P3, B tampon kilidini aldi
+[   66.35 ms] P3 -> B tamponuna 3007 ekledi (doluluk: 1/5)
+[   66.35 ms] Is parcacigi P3, B tampon kilidini birakti
+[   66.36 ms] C5 <- B tamponundan 3007 tuketti (doluluk: 0/5)
+[   66.36 ms] Is parcacigi C5, B tampon kilidini birakti
+[   66.36 ms] Is parcacigi C5, A tampon kilidini aldi
+[   66.36 ms] C5 -> A tamponuna 3007 ekledi (doluluk: 5/5)
+[   66.37 ms] Is parcacigi C5, A tampon kilidini birakti
+[   66.37 ms] Is parcacigi C4, B tampon kilidini aldi
+[   74.96 ms] Is parcacigi P2, A tampon kilidini aldi
+[   74.99 ms] Is parcacigi P1, A tampon kilidini aldi
+[   74.99 ms] Is parcacigi C2, A tampon kilidini aldi
+[   75.00 ms] C2 <- A tamponundan 1006 tuketti (doluluk: 4/5)
+[   75.43 ms] Is parcacigi C2, A tampon kilidini birakti
+[   75.46 ms] Is parcacigi C1, A tampon kilidini aldi
+[   75.50 ms] C1 <- A tamponundan 3006 tuketti (doluluk: 3/5)
+[   75.51 ms] Is parcacigi C1, A tampon kilidini birakti
+[   75.56 ms] P2 -> A tamponuna 2008 ekledi (doluluk: 4/5)
+[   75.56 ms] Is parcacigi P2, A tampon kilidini birakti
+[   75.57 ms] P1 -> A tamponuna 1008 ekledi (doluluk: 5/5)
+[   75.57 ms] Is parcacigi P1, A tampon kilidini birakti
+[   76.11 ms] Is parcacigi P4, B tampon kilidini aldi
+[   76.14 ms] P4 -> B tamponuna 4008 ekledi (doluluk: 1/5)
+[   76.16 ms] Is parcacigi P4, B tampon kilidini birakti
+[   76.21 ms] C4 <- B tamponundan 4008 tuketti (doluluk: 0/5)
+[   76.40 ms] Is parcacigi C4, B tampon kilidini birakti
+[   76.41 ms] Is parcacigi C3, B tampon kilidini aldi
+[   76.44 ms] Is parcacigi P3, B tampon kilidini aldi
+[   76.44 ms] P3 -> B tamponuna 3008 ekledi (doluluk: 1/5)
+[   76.45 ms] Is parcacigi P3, B tampon kilidini birakti
+[   76.46 ms] C3 <- B tamponundan 3008 tuketti (doluluk: 0/5)
+[   76.46 ms] Is parcacigi C3, B tampon kilidini birakti
+[   76.72 ms] Is parcacigi C5, B tampon kilidini aldi
+[   85.84 ms] Is parcacigi P1, A tampon kilidini aldi
+[   85.97 ms] Is parcacigi C2, A tampon kilidini aldi
+[   85.98 ms] C2 <- A tamponundan 2007 tuketti (doluluk: 4/5)
+[   85.98 ms] Is parcacigi C2, A tampon kilidini birakti
+[   86.05 ms] P1 -> A tamponuna 1009 ekledi (doluluk: 5/5)
+[   86.06 ms] Is parcacigi P1, A tampon kilidini birakti
+[   86.09 ms] Is parcacigi P2, A tampon kilidini aldi
+[   87.52 ms] Is parcacigi C1, A tampon kilidini aldi
+[   87.54 ms] C1 <- A tamponundan 1007 tuketti (doluluk: 4/5)
+[   87.54 ms] Is parcacigi C1, A tampon kilidini birakti
+[   87.75 ms] Is parcacigi P4, B tampon kilidini aldi
+[   87.75 ms] P4 -> B tamponuna 4009 ekledi (doluluk: 1/5)
+[   87.76 ms] Is parcacigi P4, B tampon kilidini birakti
+[   87.77 ms] Is parcacigi P3, B tampon kilidini aldi
+[   87.77 ms] P3 -> B tamponuna 3009 ekledi (doluluk: 2/5)
+[   87.77 ms] Is parcacigi P3, B tampon kilidini birakti
+[   87.78 ms] Is parcacigi C3, B tampon kilidini aldi
+[   87.78 ms] C3 <- B tamponundan 4009 tuketti (doluluk: 1/5)
+[   87.78 ms] Is parcacigi C3, B tampon kilidini birakti
+[   87.79 ms] C5 <- B tamponundan 3009 tuketti (doluluk: 0/5)
+[   87.79 ms] Is parcacigi C5, B tampon kilidini birakti
+[   87.79 ms] Is parcacigi C5, A tampon kilidini aldi
+[   87.80 ms] C5 -> A tamponuna 3009 ekledi (doluluk: 5/5)
+[   87.80 ms] Is parcacigi C5, A tampon kilidini birakti
+[   89.41 ms] Is parcacigi C4, B tampon kilidini aldi
+[   96.90 ms] Is parcacigi C2, A tampon kilidini aldi
+[   96.92 ms] C2 <- A tamponundan 3007 tuketti (doluluk: 4/5)
+[   97.06 ms] Is parcacigi C2, A tampon kilidini birakti
+[   97.22 ms] Is parcacigi P1, A tampon kilidini aldi
+[   97.23 ms] P1 -> A tamponuna 1010 ekledi (doluluk: 5/5)
+[   97.24 ms] Is parcacigi P1, A tampon kilidini birakti
+[   98.97 ms] Is parcacigi P4, B tampon kilidini aldi
+[   98.99 ms] P4 -> B tamponuna 4010 ekledi (doluluk: 1/5)
+[   98.99 ms] Is parcacigi P4, B tampon kilidini birakti
+[   99.34 ms] Is parcacigi C5, B tampon kilidini aldi
+[   99.40 ms] C5 <- B tamponundan 4010 tuketti (doluluk: 0/5)
+[   99.41 ms] Is parcacigi C5, B tampon kilidini birakti
+[   99.41 ms] Is parcacigi C5, A tampon kilidini aldi
+[   99.42 ms] Is parcacigi C3, B tampon kilidini aldi
+[   99.44 ms] Is parcacigi P3, B tampon kilidini aldi
+[   99.44 ms] P3 -> B tamponuna 3010 ekledi (doluluk: 1/5)
+[   99.45 ms] Is parcacigi P3, B tampon kilidini birakti
+[   99.46 ms] C3 <- B tamponundan 3010 tuketti (doluluk: 0/5)
+[   99.47 ms] Is parcacigi C3, B tampon kilidini birakti
+[   99.64 ms] Is parcacigi C1, A tampon kilidini aldi
+[   99.72 ms] C1 <- A tamponundan 2008 tuketti (doluluk: 4/5)
+[   99.73 ms] Is parcacigi C1, A tampon kilidini birakti
+[   99.77 ms] P2 -> A tamponuna 2009 ekledi (doluluk: 5/5)
+[   99.78 ms] Is parcacigi P2, A tampon kilidini birakti
+[  107.33 ms] Is parcacigi P1, A tampon kilidini aldi
+[  107.46 ms] Is parcacigi C2, A tampon kilidini aldi
+[  107.48 ms] C2 <- A tamponundan 1008 tuketti (doluluk: 4/5)
+[  107.49 ms] Is parcacigi C2, A tampon kilidini birakti
+[  107.52 ms] C5 -> A tamponuna 4010 ekledi (doluluk: 5/5)
+[  107.52 ms] Is parcacigi C5, A tampon kilidini birakti
+[  109.25 ms] Is parcacigi P4, B tampon kilidini aldi
+[  109.31 ms] P4 -> B tamponuna 4011 ekledi (doluluk: 1/5)
+[  109.33 ms] Is parcacigi P4, B tampon kilidini birakti
+[  109.34 ms] C4 <- B tamponundan 4011 tuketti (doluluk: 0/5)
+[  109.34 ms] Is parcacigi C4, B tampon kilidini birakti
+[  109.72 ms] Is parcacigi C3, B tampon kilidini aldi
+[  109.89 ms] Is parcacigi P2, A tampon kilidini aldi
+[  109.94 ms] Is parcacigi P3, B tampon kilidini aldi
+[  109.96 ms] P3 -> B tamponuna 3011 ekledi (doluluk: 1/5)
+[  109.97 ms] Is parcacigi P3, B tampon kilidini birakti
+[  110.20 ms] Is parcacigi C1, A tampon kilidini aldi
+[  110.22 ms] C1 <- A tamponundan 1009 tuketti (doluluk: 4/5)
+[  110.26 ms] Is parcacigi C1, A tampon kilidini birakti
+[  110.24 ms] C3 <- B tamponundan 3011 tuketti (doluluk: 0/5)
+[  110.36 ms] Is parcacigi C3, B tampon kilidini birakti
+[  110.38 ms] P1 -> A tamponuna 1011 ekledi (doluluk: 5/5)
+[  110.38 ms] Is parcacigi P1, A tampon kilidini birakti
+[  120.72 ms] Is parcacigi C4, B tampon kilidini aldi
+[  120.76 ms] Is parcacigi P4, B tampon kilidini aldi
+[  120.76 ms] P4 -> B tamponuna 4012 ekledi (doluluk: 1/5)
+[  120.79 ms] Is parcacigi C1, A tampon kilidini aldi
+[  120.79 ms] C1 <- A tamponundan 3009 tuketti (doluluk: 4/5)
+[  120.86 ms] Is parcacigi C1, A tampon kilidini birakti
+[  120.87 ms] Is parcacigi P4, B tampon kilidini birakti
+[  120.99 ms] P2 -> A tamponuna 2010 ekledi (doluluk: 5/5)
+[  121.01 ms] Is parcacigi P2, A tampon kilidini birakti
+[  121.02 ms] Is parcacigi C5, B tampon kilidini aldi
+[  121.02 ms] C5 <- B tamponundan 4012 tuketti (doluluk: 0/5)
+[  121.03 ms] Is parcacigi C5, B tampon kilidini birakti
+[  121.04 ms] Is parcacigi C5, A tampon kilidini aldi
+[  121.05 ms] Is parcacigi P3, B tampon kilidini aldi
+[  121.06 ms] P3 -> B tamponuna 3012 ekledi (doluluk: 1/5)
+[  121.13 ms] Is parcacigi P3, B tampon kilidini birakti
+[  121.18 ms] Is parcacigi C2, A tampon kilidini aldi
+[  121.18 ms] C2 <- A tamponundan 1010 tuketti (doluluk: 4/5)
+[  121.19 ms] Is parcacigi C2, A tampon kilidini birakti
+[  121.23 ms] C5 -> A tamponuna 4012 ekledi (doluluk: 5/5)
+[  121.23 ms] Is parcacigi C5, A tampon kilidini birakti
+[  121.26 ms] C4 <- B tamponundan 3012 tuketti (doluluk: 0/5)
+[  121.27 ms] Is parcacigi C4, B tampon kilidini birakti
+[  123.32 ms] Is parcacigi C3, B tampon kilidini aldi
+[  123.40 ms] Is parcacigi P1, A tampon kilidini aldi
+[  131.58 ms] Is parcacigi P4, B tampon kilidini aldi
+[  131.65 ms] P4 -> B tamponuna 4013 ekledi (doluluk: 1/5)
+[  131.67 ms] Is parcacigi P4, B tampon kilidini birakti
+[  131.68 ms] Is parcacigi C5, B tampon kilidini aldi
+[  131.68 ms] C5 <- B tamponundan 4013 tuketti (doluluk: 0/5)
+[  131.68 ms] Is parcacigi C5, B tampon kilidini birakti
+[  131.68 ms] Is parcacigi C5, A tampon kilidini aldi
+[  131.69 ms] Is parcacigi P3, B tampon kilidini aldi
+[  131.70 ms] P3 -> B tamponuna 3013 ekledi (doluluk: 1/5)
+[  131.70 ms] Is parcacigi P3, B tampon kilidini birakti
+[  131.71 ms] Is parcacigi C2, A tampon kilidini aldi
+[  131.71 ms] C2 <- A tamponundan 2009 tuketti (doluluk: 4/5)
+[  131.71 ms] Is parcacigi C2, A tampon kilidini birakti
+[  131.72 ms] Is parcacigi C1, A tampon kilidini aldi
+[  131.72 ms] C1 <- A tamponundan 4010 tuketti (doluluk: 3/5)
+[  131.73 ms] Is parcacigi C1, A tampon kilidini birakti
+[  131.74 ms] C5 -> A tamponuna 4013 ekledi (doluluk: 4/5)
+[  131.74 ms] Is parcacigi C5, A tampon kilidini birakti
+[  131.75 ms] P1 -> A tamponuna 1012 ekledi (doluluk: 5/5)
+[  131.75 ms] Is parcacigi P1, A tampon kilidini birakti
+[  132.07 ms] C3 <- B tamponundan 3013 tuketti (doluluk: 0/5)
+[  132.08 ms] Is parcacigi C3, B tampon kilidini birakti
+[  132.10 ms] Is parcacigi P2, A tampon kilidini aldi
+[  132.11 ms] Is parcacigi C4, B tampon kilidini aldi
+[  142.37 ms] Is parcacigi P1, A tampon kilidini aldi
+[  142.40 ms] Is parcacigi C5, B tampon kilidini aldi
+[  142.42 ms] Is parcacigi C1, A tampon kilidini aldi
+[  142.42 ms] C1 <- A tamponundan 1011 tuketti (doluluk: 4/5)
+[  142.43 ms] Is parcacigi C1, A tampon kilidini birakti
+[  142.47 ms] P2 -> A tamponuna 2011 ekledi (doluluk: 5/5)
+[  142.47 ms] Is parcacigi P2, A tampon kilidini birakti
+[  142.48 ms] Is parcacigi P4, B tampon kilidini aldi
+[  142.49 ms] P4 -> B tamponuna 4014 ekledi (doluluk: 1/5)
+[  142.56 ms] Is parcacigi P4, B tampon kilidini birakti
+[  142.57 ms] C4 <- B tamponundan 4014 tuketti (doluluk: 0/5)
+[  142.57 ms] Is parcacigi C4, B tampon kilidini birakti
+[  142.58 ms] Is parcacigi C3, B tampon kilidini aldi
+[  142.89 ms] Is parcacigi C2, A tampon kilidini aldi
+[  142.95 ms] C2 <- A tamponundan 2010 tuketti (doluluk: 4/5)
+[  142.96 ms] Is parcacigi C2, A tampon kilidini birakti
+[  145.34 ms] P1 -> A tamponuna 1013 ekledi (doluluk: 5/5)
+[  145.45 ms] Is parcacigi P1, A tampon kilidini birakti
+[  145.47 ms] Is parcacigi P3, B tampon kilidini aldi
+[  145.48 ms] P3 -> B tamponuna 3014 ekledi (doluluk: 1/5)
+[  145.48 ms] Is parcacigi P3, B tampon kilidini birakti
+[  145.49 ms] C5 <- B tamponundan 3014 tuketti (doluluk: 0/5)
+[  145.49 ms] Is parcacigi C5, B tampon kilidini birakti
+[  145.50 ms] Is parcacigi C5, A tampon kilidini aldi
+[  152.73 ms] Is parcacigi P2, A tampon kilidini aldi
+[  153.03 ms] Is parcacigi C4, B tampon kilidini aldi
+[  153.06 ms] Is parcacigi P4, B tampon kilidini aldi
+[  153.06 ms] P4 -> B tamponuna 4015 ekledi (doluluk: 1/5)
+[  153.09 ms] Is parcacigi P4, B tampon kilidini birakti
+[  153.10 ms] C3 <- B tamponundan 4015 tuketti (doluluk: 0/5)
+[  153.10 ms] Is parcacigi C3, B tampon kilidini birakti
+[  153.15 ms] Is parcacigi C1, A tampon kilidini aldi
+[  153.16 ms] C1 <- A tamponundan 4012 tuketti (doluluk: 4/5)
+[  153.16 ms] Is parcacigi C1, A tampon kilidini birakti
+[  153.20 ms] Is parcacigi C2, A tampon kilidini aldi
+[  153.21 ms] C2 <- A tamponundan 4013 tuketti (doluluk: 3/5)
+[  153.22 ms] Is parcacigi C2, A tampon kilidini birakti
+[  153.51 ms] C5 -> A tamponuna 3014 ekledi (doluluk: 4/5)
+[  153.62 ms] Is parcacigi C5, A tampon kilidini birakti
+[  153.64 ms] P2 -> A tamponuna 2012 ekledi (doluluk: 5/5)
+[  153.64 ms] Is parcacigi P2, A tampon kilidini birakti
+[  155.61 ms] Is parcacigi P1, A tampon kilidini aldi
+[  155.64 ms] Is parcacigi P3, B tampon kilidini aldi
+[  155.65 ms] P3 -> B tamponuna 3015 ekledi (doluluk: 1/5)
+[  155.65 ms] Is parcacigi P3, B tampon kilidini birakti
+[  155.67 ms] C4 <- B tamponundan 3015 tuketti (doluluk: 0/5)
+[  155.68 ms] Is parcacigi C4, B tampon kilidini birakti
+[  163.83 ms] Is parcacigi C3, B tampon kilidini aldi
+[  163.86 ms] Is parcacigi C1, A tampon kilidini aldi
+[  163.86 ms] C1 <- A tamponundan 1012 tuketti (doluluk: 4/5)
+[  163.87 ms] Is parcacigi C1, A tampon kilidini birakti
+[  163.87 ms] Is parcacigi C2, A tampon kilidini aldi
+[  163.88 ms] C2 <- A tamponundan 2011 tuketti (doluluk: 3/5)
+[  163.88 ms] Is parcacigi C2, A tampon kilidini birakti
+[  163.94 ms] P1 -> A tamponuna 1014 ekledi (doluluk: 4/5)
+[  163.94 ms] Is parcacigi P1, A tampon kilidini birakti
+[  163.96 ms] Is parcacigi P2, A tampon kilidini aldi
+[  163.97 ms] P2 -> A tamponuna 2013 ekledi (doluluk: 5/5)
+[  163.97 ms] Is parcacigi P2, A tampon kilidini birakti
+[  163.98 ms] Is parcacigi C5, B tampon kilidini aldi
+[  163.99 ms] Is parcacigi P4, B tampon kilidini aldi
+[  163.99 ms] P4 -> B tamponuna 4016 ekledi (doluluk: 1/5)
+[  163.99 ms] Is parcacigi P4, B tampon kilidini birakti
+[  164.12 ms] C3 <- B tamponundan 4016 tuketti (doluluk: 0/5)
+[  164.13 ms] Is parcacigi C3, B tampon kilidini birakti
+[  165.77 ms] Is parcacigi C4, B tampon kilidini aldi
+[  165.96 ms] Is parcacigi P3, B tampon kilidini aldi
+[  165.96 ms] P3 -> B tamponuna 3016 ekledi (doluluk: 1/5)
+[  165.96 ms] Is parcacigi P3, B tampon kilidini birakti
+[  166.14 ms] C5 <- B tamponundan 3016 tuketti (doluluk: 0/5)
+[  166.15 ms] Is parcacigi C5, B tampon kilidini birakti
+[  166.15 ms] Is parcacigi C5, A tampon kilidini aldi
+[  174.24 ms] Is parcacigi P2, A tampon kilidini aldi
+[  174.38 ms] Is parcacigi P4, B tampon kilidini aldi
+[  174.38 ms] P4 -> B tamponuna 4017 ekledi (doluluk: 1/5)
+[  174.42 ms] Is parcacigi P4, B tampon kilidini birakti
+[  174.61 ms] C4 <- B tamponundan 4017 tuketti (doluluk: 0/5)
+[  174.62 ms] Is parcacigi C4, B tampon kilidini birakti
+[  176.57 ms] Is parcacigi C3, B tampon kilidini aldi
+[  176.58 ms] Is parcacigi P3, B tampon kilidini aldi
+[  176.58 ms] P3 -> B tamponuna 3017 ekledi (doluluk: 1/5)
+[  176.59 ms] Is parcacigi P3, B tampon kilidini birakti
+[  176.59 ms] Is parcacigi P1, A tampon kilidini aldi
+[  176.60 ms] C3 <- B tamponundan 3017 tuketti (doluluk: 0/5)
+[  176.60 ms] Is parcacigi C3, B tampon kilidini birakti
+[  176.60 ms] Is parcacigi C1, A tampon kilidini aldi
+[  176.60 ms] C1 <- A tamponundan 1013 tuketti (doluluk: 4/5)
+[  176.61 ms] Is parcacigi C1, A tampon kilidini birakti
+[  176.65 ms] Is parcacigi C2, A tampon kilidini aldi
+[  176.65 ms] C2 <- A tamponundan 3014 tuketti (doluluk: 3/5)
+[  176.74 ms] Is parcacigi C2, A tampon kilidini birakti
+[  176.78 ms] P2 -> A tamponuna 2014 ekledi (doluluk: 4/5)
+[  176.79 ms] Is parcacigi P2, A tampon kilidini birakti
+[  176.79 ms] C5 -> A tamponuna 3016 ekledi (doluluk: 5/5)
+[  176.79 ms] Is parcacigi C5, A tampon kilidini birakti
+[  184.82 ms] Is parcacigi P4, B tampon kilidini aldi
+[  184.84 ms] P4 -> B tamponuna 4018 ekledi (doluluk: 1/5)
+[  184.85 ms] Is parcacigi P4, B tampon kilidini birakti
+[  184.86 ms] Is parcacigi C4, B tampon kilidini aldi
+[  184.86 ms] C4 <- B tamponundan 4018 tuketti (doluluk: 0/5)
+[  184.86 ms] Is parcacigi C4, B tampon kilidini birakti
+[  187.75 ms] Is parcacigi C3, B tampon kilidini aldi
+[  187.78 ms] Is parcacigi C1, A tampon kilidini aldi
+[  187.78 ms] C1 <- A tamponundan 2012 tuketti (doluluk: 4/5)
+[  187.79 ms] Is parcacigi C5, B tampon kilidini aldi
+[  187.81 ms] Is parcacigi C1, A tampon kilidini birakti
+[  187.82 ms] P1 -> A tamponuna 1015 ekledi (doluluk: 5/5)
+[  187.82 ms] Is parcacigi P1, A tampon kilidini birakti
+[  187.83 ms] Is parcacigi P2, A tampon kilidini aldi
+[  187.84 ms] Is parcacigi P3, B tampon kilidini aldi
+[  187.85 ms] P3 -> B tamponuna 3018 ekledi (doluluk: 1/5)
+[  187.85 ms] Is parcacigi P3, B tampon kilidini birakti
+[  187.86 ms] C3 <- B tamponundan 3018 tuketti (doluluk: 0/5)
+[  187.87 ms] Is parcacigi C3, B tampon kilidini birakti
+[  188.80 ms] Is parcacigi C2, A tampon kilidini aldi
+[  188.82 ms] C2 <- A tamponundan 1014 tuketti (doluluk: 4/5)
+[  188.93 ms] Is parcacigi C2, A tampon kilidini birakti
+[  189.04 ms] P2 -> A tamponuna 2015 ekledi (doluluk: 5/5)
+[  189.05 ms] Is parcacigi P2, A tampon kilidini birakti
+[  195.72 ms] Is parcacigi P4, B tampon kilidini aldi
+[  195.75 ms] P4 -> B tamponuna 4019 ekledi (doluluk: 1/5)
+[  195.77 ms] Is parcacigi P4, B tampon kilidini birakti
+[  195.95 ms] C5 <- B tamponundan 4019 tuketti (doluluk: 0/5)
+[  195.95 ms] Is parcacigi C5, B tampon kilidini birakti
+[  195.95 ms] Is parcacigi C5, A tampon kilidini aldi
+[  195.96 ms] Is parcacigi C4, B tampon kilidini aldi
+[  198.64 ms] Is parcacigi P3, B tampon kilidini aldi
+[  198.66 ms] P3 -> B tamponuna 3019 ekledi (doluluk: 1/5)
+[  198.66 ms] Is parcacigi P3, B tampon kilidini birakti
+[  198.67 ms] Is parcacigi C3, B tampon kilidini aldi
+[  198.68 ms] C3 <- B tamponundan 3019 tuketti (doluluk: 0/5)
+[  198.68 ms] Is parcacigi C3, B tampon kilidini birakti
+[  198.65 ms] Is parcacigi C1, A tampon kilidini aldi
+[  198.79 ms] C1 <- A tamponundan 2013 tuketti (doluluk: 4/5)
+[  198.80 ms] Is parcacigi C1, A tampon kilidini birakti
+[  198.84 ms] C5 -> A tamponuna 4019 ekledi (doluluk: 5/5)
+[  198.84 ms] Is parcacigi C5, A tampon kilidini birakti
+[  199.05 ms] Is parcacigi P1, A tampon kilidini aldi
+[  199.71 ms] Is parcacigi P2, A tampon kilidini aldi
+[  199.77 ms] Is parcacigi C2, A tampon kilidini aldi
+[  199.77 ms] C2 <- A tamponundan 2014 tuketti (doluluk: 4/5)
+[  199.77 ms] Is parcacigi C2, A tampon kilidini birakti
+[  199.89 ms] P1 -> A tamponuna 1016 ekledi (doluluk: 5/5)
+[  199.89 ms] Is parcacigi P1, A tampon kilidini birakti
+[  206.05 ms] Is parcacigi P4, B tampon kilidini aldi
+[  206.11 ms] P4 -> B tamponuna 4020 ekledi (doluluk: 1/5)
+[  206.12 ms] Is parcacigi P4, B tampon kilidini birakti
+[  206.23 ms] C4 <- B tamponundan 4020 tuketti (doluluk: 0/5)
+[  206.23 ms] Is parcacigi C4, B tampon kilidini birakti
+[  209.40 ms] Is parcacigi C3, B tampon kilidini aldi
+[  209.58 ms] Is parcacigi P3, B tampon kilidini aldi
+[  209.83 ms] P3 -> B tamponuna 3020 ekledi (doluluk: 1/5)
+[  210.17 ms] Is parcacigi P3, B tampon kilidini birakti
+[  209.95 ms] Is parcacigi P1, A tampon kilidini aldi
+[  210.27 ms] C3 <- B tamponundan 3020 tuketti (doluluk: 0/5)
+[  210.28 ms] Is parcacigi C3, B tampon kilidini birakti
+[  210.28 ms] Is parcacigi C5, B tampon kilidini aldi
+[  210.29 ms] Is parcacigi C2, A tampon kilidini aldi
+[  210.29 ms] C2 <- A tamponundan 3016 tuketti (doluluk: 4/5)
+[  210.29 ms] Is parcacigi C2, A tampon kilidini birakti
+[  210.32 ms] Is parcacigi C1, A tampon kilidini aldi
+[  210.33 ms] C1 <- A tamponundan 1015 tuketti (doluluk: 3/5)
+[  210.34 ms] Is parcacigi C1, A tampon kilidini birakti
+[  210.34 ms] P1 -> A tamponuna 1017 ekledi (doluluk: 4/5)
+[  210.34 ms] Is parcacigi P1, A tampon kilidini birakti
+[  210.35 ms] P2 -> A tamponuna 2016 ekledi (doluluk: 5/5)
+[  210.35 ms] Is parcacigi P2, A tampon kilidini birakti
+[  216.55 ms] Is parcacigi C4, B tampon kilidini aldi
+[  217.18 ms] Is parcacigi P4, B tampon kilidini aldi
+[  217.19 ms] P4 -> B tamponuna 4021 ekledi (doluluk: 1/5)
+[  217.20 ms] Is parcacigi P4, B tampon kilidini birakti
+[  217.21 ms] C5 <- B tamponundan 4021 tuketti (doluluk: 0/5)
+[  217.21 ms] Is parcacigi C5, B tampon kilidini birakti
+[  217.22 ms] Is parcacigi C5, A tampon kilidini aldi
+[  221.05 ms] Is parcacigi P1, A tampon kilidini aldi
+[  221.07 ms] Is parcacigi P2, A tampon kilidini aldi
+[  221.08 ms] Is parcacigi P3, B tampon kilidini aldi
+[  221.09 ms] P3 -> B tamponuna 3021 ekledi (doluluk: 1/5)
+[  221.09 ms] Is parcacigi P3, B tampon kilidini birakti
+[  221.10 ms] C4 <- B tamponundan 3021 tuketti (doluluk: 0/5)
+[  221.10 ms] Is parcacigi C4, B tampon kilidini birakti
+[  221.34 ms] Is parcacigi C2, A tampon kilidini aldi
+[  221.35 ms] C2 <- A tamponundan 2015 tuketti (doluluk: 4/5)
+[  221.36 ms] Is parcacigi C2, A tampon kilidini birakti
+[  221.37 ms] C5 -> A tamponuna 4021 ekledi (doluluk: 5/5)
+[  221.37 ms] Is parcacigi C5, A tampon kilidini birakti
+[  221.45 ms] Is parcacigi C1, A tampon kilidini aldi
+[  221.46 ms] C1 <- A tamponundan 4019 tuketti (doluluk: 4/5)
+[  221.53 ms] Is parcacigi C1, A tampon kilidini birakti
+[  221.54 ms] P1 -> A tamponuna 1018 ekledi (doluluk: 5/5)
+[  221.54 ms] Is parcacigi P1, A tampon kilidini birakti
+[  221.37 ms] Is parcacigi C3, B tampon kilidini aldi
+[  231.83 ms] Is parcacigi P1, A tampon kilidini aldi
+[  231.89 ms] Is parcacigi C1, A tampon kilidini aldi
+[  231.90 ms] C1 <- A tamponundan 1016 tuketti (doluluk: 4/5)
+[  231.90 ms] Is parcacigi C1, A tampon kilidini birakti
+[  231.91 ms] P2 -> A tamponuna 2017 ekledi (doluluk: 5/5)
+[  231.92 ms] Is parcacigi P2, A tampon kilidini birakti
+[  231.93 ms] Is parcacigi P4, B tampon kilidini aldi
+[  231.93 ms] P4 -> B tamponuna 4022 ekledi (doluluk: 1/5)
+[  232.00 ms] Is parcacigi P4, B tampon kilidini birakti
+[  232.00 ms] Is parcacigi P3, B tampon kilidini aldi
+[  232.00 ms] P3 -> B tamponuna 3022 ekledi (doluluk: 2/5)
+[  232.01 ms] Is parcacigi P3, B tampon kilidini birakti
+[  232.01 ms] Is parcacigi C2, A tampon kilidini aldi
+[  232.02 ms] C2 <- A tamponundan 1017 tuketti (doluluk: 4/5)
+[  232.01 ms] Is parcacigi C4, B tampon kilidini aldi
+[  232.02 ms] C4 <- B tamponundan 4022 tuketti (doluluk: 1/5)
+[  232.02 ms] Is parcacigi C4, B tampon kilidini birakti
+[  232.02 ms] C3 <- B tamponundan 3022 tuketti (doluluk: 0/5)
+[  232.03 ms] Is parcacigi C3, B tampon kilidini birakti
+[  232.06 ms] Is parcacigi C5, B tampon kilidini aldi
+[  232.02 ms] Is parcacigi C2, A tampon kilidini birakti
+[  232.43 ms] P1 -> A tamponuna 1019 ekledi (doluluk: 5/5)
+[  232.44 ms] Is parcacigi P1, A tampon kilidini birakti
+[  242.34 ms] Is parcacigi C1, A tampon kilidini aldi
+[  242.38 ms] C1 <- A tamponundan 2016 tuketti (doluluk: 4/5)
+[  242.38 ms] Is parcacigi C1, A tampon kilidini birakti
+[  242.39 ms] Is parcacigi C2, A tampon kilidini aldi
+[  242.39 ms] C2 <- A tamponundan 4021 tuketti (doluluk: 3/5)
+[  242.39 ms] Is parcacigi C2, A tampon kilidini birakti
+[  242.61 ms] Is parcacigi C4, B tampon kilidini aldi
+[  242.63 ms] Is parcacigi C3, B tampon kilidini aldi
+[  242.64 ms] Is parcacigi P4, B tampon kilidini aldi
+[  242.64 ms] P4 -> B tamponuna 4023 ekledi (doluluk: 1/5)
+[  242.72 ms] Is parcacigi P2, A tampon kilidini aldi
+[  242.73 ms] P2 -> A tamponuna 2018 ekledi (doluluk: 4/5)
+[  242.73 ms] Is parcacigi P2, A tampon kilidini birakti
+[  242.74 ms] Is parcacigi P4, B tampon kilidini birakti
+[  242.75 ms] C5 <- B tamponundan 4023 tuketti (doluluk: 0/5)
+[  242.75 ms] Is parcacigi C5, B tampon kilidini birakti
+[  242.75 ms] Is parcacigi C5, A tampon kilidini aldi
+[  242.75 ms] C5 -> A tamponuna 4023 ekledi (doluluk: 5/5)
+[  242.75 ms] Is parcacigi C5, A tampon kilidini birakti
+[  242.76 ms] Is parcacigi P3, B tampon kilidini aldi
+[  242.76 ms] P3 -> B tamponuna 3023 ekledi (doluluk: 1/5)
+[  242.76 ms] Is parcacigi P3, B tampon kilidini birakti
+[  242.77 ms] C4 <- B tamponundan 3023 tuketti (doluluk: 0/5)
+[  242.77 ms] Is parcacigi C4, B tampon kilidini birakti
+[  243.38 ms] Is parcacigi P1, A tampon kilidini aldi
+[  252.70 ms] Is parcacigi C1, A tampon kilidini aldi
+[  252.71 ms] C1 <- A tamponundan 1018 tuketti (doluluk: 4/5)
+[  252.72 ms] Is parcacigi C1, A tampon kilidini birakti
+[  252.74 ms] Is parcacigi C2, A tampon kilidini aldi
+[  252.74 ms] C2 <- A tamponundan 2017 tuketti (doluluk: 3/5)
+[  252.75 ms] Is parcacigi C2, A tampon kilidini birakti
+[  252.77 ms] P1 -> A tamponuna 1020 ekledi (doluluk: 4/5)
+[  252.78 ms] Is parcacigi P1, A tampon kilidini birakti
+[  253.24 ms] Is parcacigi C5, B tampon kilidini aldi
+[  253.25 ms] Is parcacigi P3, B tampon kilidini aldi
+[  253.26 ms] P3 -> B tamponuna 3024 ekledi (doluluk: 1/5)
+[  253.26 ms] Is parcacigi P3, B tampon kilidini birakti
+[  253.27 ms] Is parcacigi C4, B tampon kilidini aldi
+[  253.27 ms] C4 <- B tamponundan 3024 tuketti (doluluk: 0/5)
+[  253.27 ms] Is parcacigi C4, B tampon kilidini birakti
+[  253.28 ms] Is parcacigi P4, B tampon kilidini aldi
+[  253.28 ms] P4 -> B tamponuna 4024 ekledi (doluluk: 1/5)
+[  253.29 ms] Is parcacigi P4, B tampon kilidini birakti
+[  253.29 ms] C5 <- B tamponundan 4024 tuketti (doluluk: 0/5)
+[  253.29 ms] Is parcacigi C5, B tampon kilidini birakti
+[  253.29 ms] Is parcacigi C5, A tampon kilidini aldi
+[  253.29 ms] C5 -> A tamponuna 4024 ekledi (doluluk: 5/5)
+[  253.29 ms] Is parcacigi C5, A tampon kilidini birakti
+[  253.56 ms] Is parcacigi P2, A tampon kilidini aldi
+[  264.18 ms] Is parcacigi C4, B tampon kilidini aldi
+[  264.22 ms] Is parcacigi P4, B tampon kilidini aldi
+[  264.22 ms] P4 -> B tamponuna 4025 ekledi (doluluk: 1/5)
+[  264.23 ms] Is parcacigi P4, B tampon kilidini birakti
+[  264.24 ms] Is parcacigi C5, B tampon kilidini aldi
+[  264.24 ms] C5 <- B tamponundan 4025 tuketti (doluluk: 0/5)
+[  264.24 ms] Is parcacigi C5, B tampon kilidini birakti
+[  264.24 ms] Is parcacigi C5, A tampon kilidini aldi
+[  264.25 ms] Is parcacigi C2, A tampon kilidini aldi
+[  264.25 ms] C2 <- A tamponundan 1019 tuketti (doluluk: 4/5)
+[  264.26 ms] Is parcacigi C2, A tampon kilidini birakti
+[  264.27 ms] Is parcacigi P3, B tampon kilidini aldi
+[  264.27 ms] P3 -> B tamponuna 3025 ekledi (doluluk: 1/5)
+[  264.27 ms] Is parcacigi P3, B tampon kilidini birakti
+[  264.28 ms] C3 <- B tamponundan 3025 tuketti (doluluk: 0/5)
+[  264.29 ms] Is parcacigi C3, B tampon kilidini birakti
+[  264.31 ms] Is parcacigi P1, A tampon kilidini aldi
+[  264.31 ms] P1 -> A tamponuna 1021 ekledi (doluluk: 5/5)
+[  264.31 ms] Is parcacigi P1, A tampon kilidini birakti
+[  264.42 ms] Is parcacigi C1, A tampon kilidini aldi
+[  264.43 ms] C1 <- A tamponundan 2018 tuketti (doluluk: 4/5)
+[  264.51 ms] Is parcacigi C1, A tampon kilidini birakti
+[  264.64 ms] C5 -> A tamponuna 4025 ekledi (doluluk: 5/5)
+[  264.64 ms] Is parcacigi C5, A tampon kilidini birakti
+[  274.41 ms] Is parcacigi C3, B tampon kilidini aldi
+[  274.85 ms] Is parcacigi P3, B tampon kilidini aldi
+[  274.86 ms] P3 -> B tamponuna 3026 ekledi (doluluk: 1/5)
+[  274.87 ms] Is parcacigi P3, B tampon kilidini birakti
+[  274.87 ms] Is parcacigi P4, B tampon kilidini aldi
+[  274.88 ms] P4 -> B tamponuna 4026 ekledi (doluluk: 2/5)
+[  274.92 ms] Is parcacigi P4, B tampon kilidini birakti
+[  274.63 ms] Is parcacigi C2, A tampon kilidini aldi
+[  274.94 ms] C2 <- A tamponundan 4023 tuketti (doluluk: 4/5)
+[  274.94 ms] Is parcacigi C2, A tampon kilidini birakti
+[  274.95 ms] Is parcacigi C5, B tampon kilidini aldi
+[  274.95 ms] C5 <- B tamponundan 3026 tuketti (doluluk: 1/5)
+[  274.95 ms] Is parcacigi C5, B tampon kilidini birakti
+[  274.95 ms] Is parcacigi C5, A tampon kilidini aldi
+[  274.95 ms] C5 -> A tamponuna 3026 ekledi (doluluk: 5/5)
+[  274.95 ms] Is parcacigi C5, A tampon kilidini birakti
+[  274.96 ms] C4 <- B tamponundan 4026 tuketti (doluluk: 0/5)
+[  274.96 ms] Is parcacigi C4, B tampon kilidini birakti
+[  274.96 ms] Is parcacigi C1, A tampon kilidini aldi
+[  274.97 ms] C1 <- A tamponundan 1020 tuketti (doluluk: 4/5)
+[  274.97 ms] Is parcacigi C1, A tampon kilidini birakti
+[  274.97 ms] Is parcacigi P1, A tampon kilidini aldi
+[  274.97 ms] P1 -> A tamponuna 1022 ekledi (doluluk: 5/5)
+[  274.98 ms] Is parcacigi P1, A tampon kilidini birakti
+[  285.35 ms] Is parcacigi P1, A tampon kilidini aldi
+[  285.39 ms] Is parcacigi C4, B tampon kilidini aldi
+[  285.40 ms] Is parcacigi C1, A tampon kilidini aldi
+[  285.40 ms] C1 <- A tamponundan 4024 tuketti (doluluk: 4/5)
+[  285.41 ms] Is parcacigi C1, A tampon kilidini birakti
+[  285.42 ms] Is parcacigi C5, B tampon kilidini aldi
+[  285.43 ms] Is parcacigi C2, A tampon kilidini aldi
+[  285.43 ms] C2 <- A tamponundan 1021 tuketti (doluluk: 3/5)
+[  285.44 ms] Is parcacigi C2, A tampon kilidini birakti
+[  285.44 ms] P2 -> A tamponuna 2019 ekledi (doluluk: 4/5)
+[  285.45 ms] Is parcacigi P2, A tampon kilidini birakti
+[  285.45 ms] Is parcacigi P3, B tampon kilidini aldi
+[  285.45 ms] P3 -> B tamponuna 3027 ekledi (doluluk: 1/5)
+[  285.46 ms] P1 -> A tamponuna 1023 ekledi (doluluk: 5/5)
+[  285.47 ms] Is parcacigi P1, A tampon kilidini birakti
+[  285.48 ms] Is parcacigi P3, B tampon kilidini birakti
+[  285.49 ms] C3 <- B tamponundan 3027 tuketti (doluluk: 0/5)
+[  285.49 ms] Is parcacigi C3, B tampon kilidini birakti
+[  285.51 ms] Is parcacigi P4, B tampon kilidini aldi
+[  285.51 ms] P4 -> B tamponuna 4027 ekledi (doluluk: 1/5)
+[  285.53 ms] Is parcacigi P4, B tampon kilidini birakti
+[  285.53 ms] C4 <- B tamponundan 4027 tuketti (doluluk: 0/5)
+[  285.54 ms] Is parcacigi C4, B tampon kilidini birakti
+[  295.71 ms] Is parcacigi C4, B tampon kilidini aldi
+[  295.74 ms] Is parcacigi P1, A tampon kilidini aldi
+[  295.76 ms] Is parcacigi P4, B tampon kilidini aldi
+[  295.76 ms] P4 -> B tamponuna 4028 ekledi (doluluk: 1/5)
+[  295.76 ms] Is parcacigi P4, B tampon kilidini birakti
+[  295.77 ms] C5 <- B tamponundan 4028 tuketti (doluluk: 0/5)
+[  295.77 ms] Is parcacigi C5, B tampon kilidini birakti
+[  295.77 ms] Is parcacigi C5, A tampon kilidini aldi
+[  295.79 ms] Is parcacigi P3, B tampon kilidini aldi
+[  295.79 ms] P3 -> B tamponuna 3028 ekledi (doluluk: 1/5)
+[  295.79 ms] Is parcacigi P3, B tampon kilidini birakti
+[  295.80 ms] C4 <- B tamponundan 3028 tuketti (doluluk: 0/5)
+[  295.80 ms] Is parcacigi C4, B tampon kilidini birakti
+[  295.80 ms] Is parcacigi C3, B tampon kilidini aldi
+[  295.81 ms] Is parcacigi C2, A tampon kilidini aldi
+[  295.81 ms] C2 <- A tamponundan 4025 tuketti (doluluk: 4/5)
+[  295.81 ms] Is parcacigi C2, A tampon kilidini birakti
+[  295.82 ms] P1 -> A tamponuna 1024 ekledi (doluluk: 5/5)
+[  295.82 ms] Is parcacigi P1, A tampon kilidini birakti
+[  295.82 ms] Is parcacigi C1, A tampon kilidini aldi
+[  295.83 ms] C1 <- A tamponundan 3026 tuketti (doluluk: 4/5)
+[  295.86 ms] Is parcacigi C1, A tampon kilidini birakti
+[  295.86 ms] C5 -> A tamponuna 4028 ekledi (doluluk: 5/5)
+[  295.86 ms] Is parcacigi C5, A tampon kilidini birakti
+[  296.16 ms] Is parcacigi P2, A tampon kilidini aldi
+[  308.64 ms] Is parcacigi P3, B tampon kilidini aldi
+[  308.67 ms] Is parcacigi P1, A tampon kilidini aldi
+[  308.87 ms] Is parcacigi C1, A tampon kilidini aldi
+[  308.87 ms] C1 <- A tamponundan 1022 tuketti (doluluk: 4/5)
+[  308.88 ms] Is parcacigi C1, A tampon kilidini birakti
+[  308.89 ms] P2 -> A tamponuna 2020 ekledi (doluluk: 5/5)
+[  308.90 ms] Is parcacigi P2, A tampon kilidini birakti
+[  308.93 ms] Is parcacigi C2, A tampon kilidini aldi
+[  308.93 ms] C2 <- A tamponundan 2019 tuketti (doluluk: 4/5)
+[  308.94 ms] Is parcacigi C2, A tampon kilidini birakti
+[  308.96 ms] P1 -> A tamponuna 1025 ekledi (doluluk: 5/5)
+[  308.97 ms] Is parcacigi P1, A tampon kilidini birakti
+[  308.99 ms] P3 -> B tamponuna 3029 ekledi (doluluk: 1/5)
+[  309.02 ms] Is parcacigi P3, B tampon kilidini birakti
+[  309.04 ms] Is parcacigi C5, B tampon kilidini aldi
+[  309.08 ms] C5 <- B tamponundan 3029 tuketti (doluluk: 0/5)
+[  309.09 ms] Is parcacigi C5, B tampon kilidini birakti
+[  309.09 ms] Is parcacigi C5, A tampon kilidini aldi
+[  309.10 ms] Is parcacigi C4, B tampon kilidini aldi
+[  309.11 ms] Is parcacigi P4, B tampon kilidini aldi
+[  309.11 ms] P4 -> B tamponuna 4029 ekledi (doluluk: 1/5)
+[  309.12 ms] Is parcacigi P4, B tampon kilidini birakti
+[  309.12 ms] C3 <- B tamponundan 4029 tuketti (doluluk: 0/5)
+[  309.12 ms] Is parcacigi C3, B tampon kilidini birakti
+[  319.91 ms] Is parcacigi C3, B tampon kilidini aldi
+[  320.10 ms] Is parcacigi P2, A tampon kilidini aldi
+[  320.12 ms] Is parcacigi C2, A tampon kilidini aldi
+[  320.12 ms] C2 <- A tamponundan 1023 tuketti (doluluk: 4/5)
+[  320.12 ms] Is parcacigi C2, A tampon kilidini birakti
+[  320.20 ms] Is parcacigi P1, A tampon kilidini aldi
+[  320.21 ms] P1 -> A tamponuna 1026 ekledi (doluluk: 5/5)
+[  320.21 ms] Is parcacigi P1, A tampon kilidini birakti
+[  320.24 ms] Is parcacigi P3, B tampon kilidini aldi
+[  320.25 ms] P3 -> B tamponuna 3030 ekledi (doluluk: 1/5)
+[  320.25 ms] Is parcacigi P3, B tampon kilidini birakti
+[  320.26 ms] C4 <- B tamponundan 3030 tuketti (doluluk: 0/5)
+[  320.26 ms] Is parcacigi C4, B tampon kilidini birakti
+[  320.61 ms] Is parcacigi C1, A tampon kilidini aldi
+[  320.62 ms] C1 <- A tamponundan 1024 tuketti (doluluk: 4/5)
+[  320.62 ms] Is parcacigi C1, A tampon kilidini birakti
+[  320.64 ms] P2 -> A tamponuna 2021 ekledi (doluluk: 5/5)
+[  320.68 ms] Is parcacigi P2, A tampon kilidini birakti
+[  320.74 ms] Is parcacigi P4, B tampon kilidini aldi
+[  320.75 ms] P4 -> B tamponuna 4030 ekledi (doluluk: 1/5)
+[  320.75 ms] Is parcacigi P4, B tampon kilidini birakti
+[  320.79 ms] C3 <- B tamponundan 4030 tuketti (doluluk: 0/5)
+[  320.79 ms] Is parcacigi C3, B tampon kilidini birakti
+[  330.88 ms] Is parcacigi C4, B tampon kilidini aldi
+[  331.12 ms] Is parcacigi C3, B tampon kilidini aldi
+[  331.32 ms] Is parcacigi P4, B tampon kilidini aldi
+[  331.33 ms] P4 -> B tamponuna 4031 ekledi (doluluk: 1/5)
+[  331.38 ms] Is parcacigi P4, B tampon kilidini birakti
+[  331.40 ms] Is parcacigi C1, A tampon kilidini aldi
+[  331.40 ms] C1 <- A tamponundan 4028 tuketti (doluluk: 4/5)
+[  331.66 ms] Is parcacigi C1, A tampon kilidini birakti
+[  331.67 ms] Is parcacigi P2, A tampon kilidini aldi
+[  331.68 ms] P2 -> A tamponuna 2022 ekledi (doluluk: 5/5)
+[  331.68 ms] Is parcacigi P2, A tampon kilidini birakti
+[  331.72 ms] Is parcacigi P1, A tampon kilidini aldi
+[  331.78 ms] Is parcacigi C2, A tampon kilidini aldi
+[  331.78 ms] C2 <- A tamponundan 2020 tuketti (doluluk: 4/5)
+[  331.78 ms] Is parcacigi C2, A tampon kilidini birakti
+[  332.35 ms] P1 -> A tamponuna 1027 ekledi (doluluk: 5/5)
+[  332.36 ms] Is parcacigi P1, A tampon kilidini birakti
+[  331.50 ms] C4 <- B tamponundan 4031 tuketti (doluluk: 0/5)
+[  332.45 ms] Is parcacigi C4, B tampon kilidini birakti
+[  332.48 ms] Is parcacigi P3, B tampon kilidini aldi
+[  332.49 ms] P3 -> B tamponuna 3031 ekledi (doluluk: 1/5)
+[  332.49 ms] Is parcacigi P3, B tampon kilidini birakti
+[  332.50 ms] C3 <- B tamponundan 3031 tuketti (doluluk: 0/5)
+[  332.50 ms] Is parcacigi C3, B tampon kilidini birakti
+[  341.45 ms] Is parcacigi P4, B tampon kilidini aldi
+[  341.64 ms] P4 -> B tamponuna 4032 ekledi (doluluk: 1/5)
+[  341.92 ms] Is parcacigi P4, B tampon kilidini birakti
+[  342.19 ms] Is parcacigi P2, A tampon kilidini aldi
+[  342.21 ms] Is parcacigi C2, A tampon kilidini aldi
+[  342.21 ms] C2 <- A tamponundan 1025 tuketti (doluluk: 4/5)
+[  342.21 ms] Is parcacigi C2, A tampon kilidini birakti
+[  342.22 ms] Is parcacigi C1, A tampon kilidini aldi
+[  342.22 ms] C1 <- A tamponundan 1026 tuketti (doluluk: 3/5)
+[  342.22 ms] Is parcacigi C1, A tampon kilidini birakti
+[  342.23 ms] P2 -> A tamponuna 2023 ekledi (doluluk: 4/5)
+[  342.23 ms] Is parcacigi P2, A tampon kilidini birakti
+[  342.27 ms] C5 -> A tamponuna 3029 ekledi (doluluk: 5/5)
+[  342.27 ms] Is parcacigi C5, A tampon kilidini birakti
+[  342.63 ms] Is parcacigi P3, B tampon kilidini aldi
+[  342.63 ms] P3 -> B tamponuna 3032 ekledi (doluluk: 2/5)
+[  342.64 ms] Is parcacigi P3, B tampon kilidini birakti
+[  342.66 ms] Is parcacigi C4, B tampon kilidini aldi
+[  342.66 ms] C4 <- B tamponundan 4032 tuketti (doluluk: 1/5)
+[  342.67 ms] Is parcacigi C4, B tampon kilidini birakti
+[  342.67 ms] Is parcacigi P1, A tampon kilidini aldi
+[  342.67 ms] Is parcacigi C3, B tampon kilidini aldi
+[  342.67 ms] C3 <- B tamponundan 3032 tuketti (doluluk: 0/5)
+[  342.68 ms] Is parcacigi C3, B tampon kilidini birakti
+[  352.17 ms] Is parcacigi P4, B tampon kilidini aldi
+[  352.20 ms] P4 -> B tamponuna 4033 ekledi (doluluk: 1/5)
+[  352.20 ms] Is parcacigi P4, B tampon kilidini birakti
+[  352.37 ms] Is parcacigi P2, A tampon kilidini aldi
+[  352.39 ms] Is parcacigi C1, A tampon kilidini aldi
+[  352.39 ms] C1 <- A tamponundan 2021 tuketti (doluluk: 4/5)
+[  352.39 ms] Is parcacigi C1, A tampon kilidini birakti
+[  352.40 ms] P1 -> A tamponuna 1028 ekledi (doluluk: 5/5)
+[  352.40 ms] Is parcacigi P1, A tampon kilidini birakti
+[  352.41 ms] Is parcacigi C2, A tampon kilidini aldi
+[  352.41 ms] C2 <- A tamponundan 2022 tuketti (doluluk: 4/5)
+[  352.42 ms] Is parcacigi C2, A tampon kilidini birakti
+[  352.42 ms] P2 -> A tamponuna 2024 ekledi (doluluk: 5/5)
+[  352.42 ms] Is parcacigi P2, A tampon kilidini birakti
+[  352.96 ms] Is parcacigi P3, B tampon kilidini aldi
+[  352.98 ms] P3 -> B tamponuna 3033 ekledi (doluluk: 2/5)
+[  352.98 ms] Is parcacigi P3, B tampon kilidini birakti
+[  353.40 ms] Is parcacigi C4, B tampon kilidini aldi
+[  353.46 ms] C4 <- B tamponundan 4033 tuketti (doluluk: 1/5)
+[  353.47 ms] Is parcacigi C4, B tampon kilidini birakti
+[  353.51 ms] Is parcacigi C3, B tampon kilidini aldi
+[  353.51 ms] C3 <- B tamponundan 3033 tuketti (doluluk: 0/5)
+[  353.52 ms] Is parcacigi C3, B tampon kilidini birakti
+[  353.52 ms] Is parcacigi C5, B tampon kilidini aldi
+[  363.07 ms] Is parcacigi P2, A tampon kilidini aldi
+[  363.10 ms] Is parcacigi C1, A tampon kilidini aldi
+[  363.10 ms] C1 <- A tamponundan 1027 tuketti (doluluk: 4/5)
+[  363.11 ms] Is parcacigi C1, A tampon kilidini birakti
+[  363.11 ms] Is parcacigi C2, A tampon kilidini aldi
+[  363.12 ms] C2 <- A tamponundan 2023 tuketti (doluluk: 3/5)
+[  363.12 ms] Is parcacigi C2, A tampon kilidini birakti
+[  363.12 ms] Is parcacigi P3, B tampon kilidini aldi
+[  363.12 ms] P3 -> B tamponuna 3034 ekledi (doluluk: 1/5)
+[  363.13 ms] Is parcacigi P3, B tampon kilidini birakti
+[  363.13 ms] Is parcacigi P1, A tampon kilidini aldi
+[  363.14 ms] P1 -> A tamponuna 1029 ekledi (doluluk: 4/5)
+[  363.14 ms] Is parcacigi P1, A tampon kilidini birakti
+[  363.14 ms] P2 -> A tamponuna 2025 ekledi (doluluk: 5/5)
+[  363.14 ms] Is parcacigi P2, A tampon kilidini birakti
+[  363.21 ms] Is parcacigi P4, B tampon kilidini aldi
+[  363.23 ms] P4 -> B tamponuna 4034 ekledi (doluluk: 2/5)
+[  363.25 ms] Is parcacigi P4, B tampon kilidini birakti
+[  363.28 ms] C5 <- B tamponundan 3034 tuketti (doluluk: 1/5)
+[  363.30 ms] Is parcacigi C5, B tampon kilidini birakti
+[  363.31 ms] Is parcacigi C5, A tampon kilidini aldi
+[  364.72 ms] Is parcacigi C3, B tampon kilidini aldi
+[  364.73 ms] C3 <- B tamponundan 4034 tuketti (doluluk: 0/5)
+[  364.74 ms] Is parcacigi C3, B tampon kilidini birakti
+[  364.74 ms] Is parcacigi C4, B tampon kilidini aldi
+[  373.62 ms] Is parcacigi P2, A tampon kilidini aldi
+[  373.67 ms] Is parcacigi P1, A tampon kilidini aldi
+[  373.68 ms] Is parcacigi P4, B tampon kilidini aldi
+[  373.68 ms] P4 -> B tamponuna 4035 ekledi (doluluk: 1/5)
+[  373.71 ms] Is parcacigi P4, B tampon kilidini birakti
+[  373.72 ms] Is parcacigi P3, B tampon kilidini aldi
+[  373.72 ms] P3 -> B tamponuna 3035 ekledi (doluluk: 2/5)
+[  373.72 ms] Is parcacigi P3, B tampon kilidini birakti
+[  373.77 ms] Is parcacigi C1, A tampon kilidini aldi
+[  373.79 ms] C1 <- A tamponundan 3029 tuketti (doluluk: 4/5)
+[  373.88 ms] Is parcacigi C1, A tampon kilidini birakti
+[  374.11 ms] C4 <- B tamponundan 4035 tuketti (doluluk: 1/5)
+[  374.34 ms] Is parcacigi C4, B tampon kilidini birakti
+[  374.37 ms] Is parcacigi C2, A tampon kilidini aldi
+[  374.37 ms] C2 <- A tamponundan 1028 tuketti (doluluk: 3/5)
+[  374.38 ms] Is parcacigi C2, A tampon kilidini birakti
+[  374.39 ms] C5 -> A tamponuna 3034 ekledi (doluluk: 4/5)
+[  374.40 ms] Is parcacigi C5, A tampon kilidini birakti
+[  374.41 ms] P2 -> A tamponuna 2026 ekledi (doluluk: 5/5)
+[  374.41 ms] Is parcacigi P2, A tampon kilidini birakti
+[  374.86 ms] Is parcacigi C3, B tampon kilidini aldi
+[  374.87 ms] C3 <- B tamponundan 3035 tuketti (doluluk: 0/5)
+[  374.87 ms] Is parcacigi C3, B tampon kilidini birakti
+[  384.61 ms] Is parcacigi C1, A tampon kilidini aldi
+[  384.89 ms] C1 <- A tamponundan 2024 tuketti (doluluk: 4/5)
+[  384.91 ms] Is parcacigi C1, A tampon kilidini birakti
+[  385.16 ms] Is parcacigi C5, B tampon kilidini aldi
+[  385.18 ms] Is parcacigi P2, A tampon kilidini aldi
+[  385.18 ms] P2 -> A tamponuna 2027 ekledi (doluluk: 5/5)
+[  385.19 ms] Is parcacigi P2, A tampon kilidini birakti
+[  385.20 ms] Is parcacigi C2, A tampon kilidini aldi
+[  385.20 ms] C2 <- A tamponundan 1029 tuketti (doluluk: 4/5)
+[  385.20 ms] Is parcacigi C2, A tampon kilidini birakti
+[  385.21 ms] Is parcacigi P4, B tampon kilidini aldi
+[  385.21 ms] P4 -> B tamponuna 4036 ekledi (doluluk: 1/5)
+[  385.22 ms] Is parcacigi P4, B tampon kilidini birakti
+[  385.23 ms] C5 <- B tamponundan 4036 tuketti (doluluk: 0/5)
+[  385.23 ms] Is parcacigi C5, B tampon kilidini birakti
+[  385.23 ms] Is parcacigi C5, A tampon kilidini aldi
+[  385.23 ms] C5 -> A tamponuna 4036 ekledi (doluluk: 5/5)
+[  385.24 ms] Is parcacigi C5, A tampon kilidini birakti
+[  385.25 ms] Is parcacigi C4, B tampon kilidini aldi
+[  385.27 ms] Is parcacigi P3, B tampon kilidini aldi
+[  385.28 ms] P3 -> B tamponuna 3036 ekledi (doluluk: 1/5)
+[  385.29 ms] Is parcacigi P3, B tampon kilidini birakti
+[  385.30 ms] Is parcacigi C3, B tampon kilidini aldi
+[  385.30 ms] C3 <- B tamponundan 3036 tuketti (doluluk: 0/5)
+[  385.31 ms] Is parcacigi C3, B tampon kilidini birakti
+[  395.73 ms] Is parcacigi C5, B tampon kilidini aldi
+[  395.82 ms] Is parcacigi P4, B tampon kilidini aldi
+[  395.83 ms] P4 -> B tamponuna 4037 ekledi (doluluk: 1/5)
+[  395.86 ms] Is parcacigi P4, B tampon kilidini birakti
+[  395.86 ms] C4 <- B tamponundan 4037 tuketti (doluluk: 0/5)
+[  395.87 ms] Is parcacigi C4, B tampon kilidini birakti
+[  395.88 ms] Is parcacigi C2, A tampon kilidini aldi
+[  395.89 ms] C2 <- A tamponundan 2025 tuketti (doluluk: 4/5)
+[  395.90 ms] Is parcacigi C2, A tampon kilidini birakti
+[  395.92 ms] P1 -> A tamponuna 1030 ekledi (doluluk: 5/5)
+[  395.92 ms] Is parcacigi P1, A tampon kilidini birakti
+[  395.93 ms] Is parcacigi P2, A tampon kilidini aldi
+[  395.93 ms] Is parcacigi C3, B tampon kilidini aldi
+[  396.28 ms] Is parcacigi C1, A tampon kilidini aldi
+[  396.37 ms] C1 <- A tamponundan 3034 tuketti (doluluk: 4/5)
+[  396.38 ms] Is parcacigi C1, A tampon kilidini birakti
+[  396.40 ms] Is parcacigi P3, B tampon kilidini aldi
+[  396.40 ms] P3 -> B tamponuna 3037 ekledi (doluluk: 1/5)
+[  396.40 ms] Is parcacigi P3, B tampon kilidini birakti
+[  396.49 ms] C5 <- B tamponundan 3037 tuketti (doluluk: 0/5)
+[  396.49 ms] Is parcacigi C5, B tampon kilidini birakti
+[  396.50 ms] Is parcacigi C5, A tampon kilidini aldi
+[  396.50 ms] C5 -> A tamponuna 3037 ekledi (doluluk: 5/5)
+[  396.50 ms] Is parcacigi C5, A tampon kilidini birakti
+[  406.14 ms] Is parcacigi C4, B tampon kilidini aldi
+[  406.16 ms] Is parcacigi P4, B tampon kilidini aldi
+[  406.17 ms] P4 -> B tamponuna 4038 ekledi (doluluk: 1/5)
+[  406.17 ms] Is parcacigi P4, B tampon kilidini birakti
+[  406.22 ms] Is parcacigi C2, A tampon kilidini aldi
+[  406.23 ms] C2 <- A tamponundan 2026 tuketti (doluluk: 4/5)
+[  406.24 ms] Is parcacigi C2, A tampon kilidini birakti
+[  406.26 ms] P2 -> A tamponuna 2028 ekledi (doluluk: 5/5)
+[  406.27 ms] Is parcacigi P2, A tampon kilidini birakti
+[  406.65 ms] Is parcacigi P3, B tampon kilidini aldi
+[  406.69 ms] P3 -> B tamponuna 3038 ekledi (doluluk: 2/5)
+[  406.70 ms] Is parcacigi P3, B tampon kilidini birakti
+[  406.71 ms] Is parcacigi C1, A tampon kilidini aldi
+[  406.71 ms] C1 <- A tamponundan 2027 tuketti (doluluk: 4/5)
+[  406.71 ms] Is parcacigi C1, A tampon kilidini birakti
+[  406.72 ms] C3 <- B tamponundan 4038 tuketti (doluluk: 1/5)
+[  406.72 ms] Is parcacigi P1, A tampon kilidini aldi
+[  406.75 ms] P1 -> A tamponuna 1031 ekledi (doluluk: 5/5)
+[  406.76 ms] Is parcacigi P1, A tampon kilidini birakti
+[  407.32 ms] Is parcacigi C3, B tampon kilidini birakti
+[  407.39 ms] C4 <- B tamponundan 3038 tuketti (doluluk: 0/5)
+[  407.39 ms] Is parcacigi C4, B tampon kilidini birakti
+[  407.40 ms] Is parcacigi C5, B tampon kilidini aldi
+[  418.21 ms] Is parcacigi C1, A tampon kilidini aldi
+[  418.24 ms] C1 <- A tamponundan 4036 tuketti (doluluk: 4/5)
+[  418.24 ms] Is parcacigi C1, A tampon kilidini birakti
+[  418.25 ms] Is parcacigi P4, B tampon kilidini aldi
+[  418.26 ms] P4 -> B tamponuna 4039 ekledi (doluluk: 1/5)
+[  418.27 ms] Is parcacigi P4, B tampon kilidini birakti
+[  418.36 ms] Is parcacigi C4, B tampon kilidini aldi
+[  418.37 ms] C4 <- B tamponundan 4039 tuketti (doluluk: 0/5)
+[  418.37 ms] Is parcacigi C4, B tampon kilidini birakti
+[  418.39 ms] Is parcacigi C3, B tampon kilidini aldi
+[  418.40 ms] Is parcacigi P3, B tampon kilidini aldi
+[  418.41 ms] P3 -> B tamponuna 3039 ekledi (doluluk: 1/5)
+[  418.41 ms] Is parcacigi P3, B tampon kilidini birakti
+[  418.42 ms] C5 <- B tamponundan 3039 tuketti (doluluk: 0/5)
+[  418.43 ms] Is parcacigi C5, B tampon kilidini birakti
+[  418.43 ms] Is parcacigi C5, A tampon kilidini aldi
+[  418.43 ms] C5 -> A tamponuna 3039 ekledi (doluluk: 5/5)
+[  418.43 ms] Is parcacigi C5, A tampon kilidini birakti
+[  418.44 ms] Is parcacigi P1, A tampon kilidini aldi
+[  420.21 ms] Is parcacigi C2, A tampon kilidini aldi
+[  420.22 ms] C2 <- A tamponundan 1030 tuketti (doluluk: 4/5)
+[  420.39 ms] Is parcacigi C2, A tampon kilidini birakti
+[  420.42 ms] Is parcacigi P2, A tampon kilidini aldi
+[  420.42 ms] P2 -> A tamponuna 2029 ekledi (doluluk: 5/5)
+[  420.43 ms] Is parcacigi P2, A tampon kilidini birakti
+[  429.31 ms] Is parcacigi C5, B tampon kilidini aldi
+[  429.49 ms] Is parcacigi C4, B tampon kilidini aldi
+[  429.70 ms] Is parcacigi P3, B tampon kilidini aldi
+[  429.72 ms] P3 -> B tamponuna 3040 ekledi (doluluk: 1/5)
+[  429.73 ms] Is parcacigi P3, B tampon kilidini birakti
+[  429.74 ms] Is parcacigi P4, B tampon kilidini aldi
+[  429.74 ms] P4 -> B tamponuna 4040 ekledi (doluluk: 2/5)
+[  429.75 ms] Is parcacigi P4, B tampon kilidini birakti
+[  429.77 ms] C3 <- B tamponundan 3040 tuketti (doluluk: 1/5)
+[  429.77 ms] Is parcacigi C3, B tampon kilidini birakti
+[  430.06 ms] C5 <- B tamponundan 4040 tuketti (doluluk: 0/5)
+[  430.07 ms] Is parcacigi C5, B tampon kilidini birakti
+[  429.71 ms] Is parcacigi C1, A tampon kilidini aldi
+[  430.18 ms] C1 <- A tamponundan 3037 tuketti (doluluk: 4/5)
+[  430.19 ms] Is parcacigi C1, A tampon kilidini birakti
+[  430.20 ms] Is parcacigi C5, A tampon kilidini aldi
+[  430.20 ms] C5 -> A tamponuna 4040 ekledi (doluluk: 5/5)
+[  430.31 ms] Is parcacigi C5, A tampon kilidini birakti
+[  430.52 ms] Is parcacigi P2, A tampon kilidini aldi
+[  430.55 ms] Is parcacigi C2, A tampon kilidini aldi
+[  430.55 ms] C2 <- A tamponundan 2028 tuketti (doluluk: 4/5)
+[  430.60 ms] Is parcacigi C2, A tampon kilidini birakti
+[  430.66 ms] P2 -> A tamponuna 2030 ekledi (doluluk: 5/5)
+[  430.68 ms] Is parcacigi P2, A tampon kilidini birakti
+[  442.29 ms] Is parcacigi C3, B tampon kilidini aldi
+[  442.32 ms] Is parcacigi C1, A tampon kilidini aldi
+[  442.76 ms] C1 <- A tamponundan 1031 tuketti (doluluk: 4/5)
+[  442.77 ms] Is parcacigi C1, A tampon kilidini birakti
+[  442.78 ms] P1 -> A tamponuna 1032 ekledi (doluluk: 5/5)
+[  442.78 ms] Is parcacigi P1, A tampon kilidini birakti
+[  442.87 ms] Is parcacigi C2, A tampon kilidini aldi
+[  443.21 ms] C2 <- A tamponundan 3039 tuketti (doluluk: 4/5)
+[  443.21 ms] Is parcacigi C2, A tampon kilidini birakti
+[  442.99 ms] Is parcacigi C5, B tampon kilidini aldi
+[  443.41 ms] Is parcacigi P4, B tampon kilidini aldi
+[  443.41 ms] P4 -> B tamponuna 4041 ekledi (doluluk: 1/5)
+[  443.42 ms] Is parcacigi P4, B tampon kilidini birakti
+[  443.42 ms] Is parcacigi P2, A tampon kilidini aldi
+[  443.42 ms] P2 -> A tamponuna 2031 ekledi (doluluk: 5/5)
+[  443.42 ms] Is parcacigi P2, A tampon kilidini birakti
+[  443.54 ms] C4 <- B tamponundan 4041 tuketti (doluluk: 0/5)
+[  443.54 ms] Is parcacigi C4, B tampon kilidini birakti
+[  443.57 ms] Is parcacigi P3, B tampon kilidini aldi
+[  443.58 ms] P3 -> B tamponuna 3041 ekledi (doluluk: 1/5)
+[  443.60 ms] Is parcacigi P3, B tampon kilidini birakti
+[  443.62 ms] C3 <- B tamponundan 3041 tuketti (doluluk: 0/5)
+[  443.63 ms] Is parcacigi C3, B tampon kilidini birakti
+[  453.05 ms] Is parcacigi C1, A tampon kilidini aldi
+[  453.13 ms] C1 <- A tamponundan 2029 tuketti (doluluk: 4/5)
+[  453.13 ms] Is parcacigi C1, A tampon kilidini birakti
+[  453.54 ms] Is parcacigi P1, A tampon kilidini aldi
+[  453.55 ms] P1 -> A tamponuna 1033 ekledi (doluluk: 5/5)
+[  453.55 ms] Is parcacigi P1, A tampon kilidini birakti
+[  453.56 ms] Is parcacigi P2, A tampon kilidini aldi
+[  453.57 ms] Is parcacigi P4, B tampon kilidini aldi
+[  453.57 ms] P4 -> B tamponuna 4042 ekledi (doluluk: 1/5)
+[  453.57 ms] Is parcacigi P4, B tampon kilidini birakti
+[  453.59 ms] C5 <- B tamponundan 4042 tuketti (doluluk: 0/5)
+[  453.60 ms] Is parcacigi C5, B tampon kilidini birakti
+[  453.60 ms] Is parcacigi C5, A tampon kilidini aldi
+[  453.78 ms] Is parcacigi C2, A tampon kilidini aldi
+[  453.80 ms] C2 <- A tamponundan 4040 tuketti (doluluk: 4/5)
+[  453.82 ms] Is parcacigi C2, A tampon kilidini birakti
+[  453.83 ms] P2 -> A tamponuna 2032 ekledi (doluluk: 5/5)
+[  453.84 ms] Is parcacigi P2, A tampon kilidini birakti
+[  453.82 ms] Is parcacigi C4, B tampon kilidini aldi
+[  453.85 ms] Is parcacigi P3, B tampon kilidini aldi
+[  453.85 ms] P3 -> B tamponuna 3042 ekledi (doluluk: 1/5)
+[  453.85 ms] Is parcacigi P3, B tampon kilidini birakti
+[  453.96 ms] C4 <- B tamponundan 3042 tuketti (doluluk: 0/5)
+[  453.96 ms] Is parcacigi C4, B tampon kilidini birakti
+[  453.97 ms] Is parcacigi C3, B tampon kilidini aldi
+[  464.00 ms] Is parcacigi C1, A tampon kilidini aldi
+[  464.17 ms] C1 <- A tamponundan 2030 tuketti (doluluk: 4/5)
+[  464.32 ms] Is parcacigi C1, A tampon kilidini birakti
+[  464.33 ms] C5 -> A tamponuna 4042 ekledi (doluluk: 5/5)
+[  464.33 ms] Is parcacigi C5, A tampon kilidini birakti
+[  464.17 ms] Is parcacigi P3, B tampon kilidini aldi
+[  465.38 ms] P3 -> B tamponuna 3043 ekledi (doluluk: 1/5)
+[  465.39 ms] Is parcacigi P3, B tampon kilidini birakti
+[  465.40 ms] Is parcacigi C4, B tampon kilidini aldi
+[  465.40 ms] C4 <- B tamponundan 3043 tuketti (doluluk: 0/5)
+[  465.40 ms] Is parcacigi C4, B tampon kilidini birakti
+[  465.54 ms] Is parcacigi P1, A tampon kilidini aldi
+[  465.56 ms] Is parcacigi P4, B tampon kilidini aldi
+[  465.56 ms] P4 -> B tamponuna 4043 ekledi (doluluk: 1/5)
+[  465.57 ms] Is parcacigi P4, B tampon kilidini birakti
+[  465.58 ms] Is parcacigi P2, A tampon kilidini aldi
+[  465.59 ms] Is parcacigi C2, A tampon kilidini aldi
+[  465.59 ms] C2 <- A tamponundan 1032 tuketti (doluluk: 4/5)
+[  465.60 ms] Is parcacigi C2, A tampon kilidini birakti
+[  465.60 ms] P1 -> A tamponuna 1034 ekledi (doluluk: 5/5)
+[  465.60 ms] Is parcacigi P1, A tampon kilidini birakti
+[  465.80 ms] C3 <- B tamponundan 4043 tuketti (doluluk: 0/5)
+[  465.81 ms] Is parcacigi C3, B tampon kilidini birakti
+[  476.47 ms] Is parcacigi C5, B tampon kilidini aldi
+[  476.67 ms] Is parcacigi P1, A tampon kilidini aldi
+[  476.72 ms] Is parcacigi P4, B tampon kilidini aldi
+[  476.72 ms] P4 -> B tamponuna 4044 ekledi (doluluk: 1/5)
+[  476.72 ms] Is parcacigi P4, B tampon kilidini birakti
+[  476.73 ms] Is parcacigi C2, A tampon kilidini aldi
+[  476.73 ms] C2 <- A tamponundan 2031 tuketti (doluluk: 4/5)
+[  476.74 ms] Is parcacigi C2, A tampon kilidini birakti
+[  476.74 ms] P2 -> A tamponuna 2033 ekledi (doluluk: 5/5)
+[  476.75 ms] Is parcacigi P2, A tampon kilidini birakti
+[  476.86 ms] Is parcacigi C4, B tampon kilidini aldi
+[  476.89 ms] C4 <- B tamponundan 4044 tuketti (doluluk: 0/5)
+[  476.90 ms] Is parcacigi C4, B tampon kilidini birakti
+[  476.92 ms] Is parcacigi P3, B tampon kilidini aldi
+[  476.92 ms] P3 -> B tamponuna 3044 ekledi (doluluk: 1/5)
+[  476.92 ms] Is parcacigi P3, B tampon kilidini birakti
+[  476.94 ms] Is parcacigi C3, B tampon kilidini aldi
+[  476.94 ms] C3 <- B tamponundan 3044 tuketti (doluluk: 0/5)
+[  476.94 ms] Is parcacigi C3, B tampon kilidini birakti
+[  477.02 ms] Is parcacigi C1, A tampon kilidini aldi
+[  477.07 ms] C1 <- A tamponundan 1033 tuketti (doluluk: 4/5)
+[  477.08 ms] Is parcacigi C1, A tampon kilidini birakti
+[  477.08 ms] P1 -> A tamponuna 1035 ekledi (doluluk: 5/5)
+[  477.09 ms] Is parcacigi P1, A tampon kilidini birakti
+[  490.39 ms] Is parcacigi P3, B tampon kilidini aldi
+[  490.42 ms] P3 -> B tamponuna 3045 ekledi (doluluk: 1/5)
+[  490.42 ms] Is parcacigi P3, B tampon kilidini birakti
+[  490.55 ms] Is parcacigi C3, B tampon kilidini aldi
+[  490.56 ms] C3 <- B tamponundan 3045 tuketti (doluluk: 0/5)
+[  490.56 ms] Is parcacigi C3, B tampon kilidini birakti
+[  491.47 ms] Is parcacigi C4, B tampon kilidini aldi
+[  491.67 ms] Is parcacigi P2, A tampon kilidini aldi
+[  491.68 ms] Is parcacigi P1, A tampon kilidini aldi
+[  491.69 ms] Is parcacigi C1, A tampon kilidini aldi
+[  491.69 ms] C1 <- A tamponundan 2032 tuketti (doluluk: 4/5)
+[  491.70 ms] Is parcacigi C1, A tampon kilidini birakti
+[  491.70 ms] P2 -> A tamponuna 2034 ekledi (doluluk: 5/5)
+[  491.71 ms] Is parcacigi P2, A tampon kilidini birakti
+[  491.71 ms] Is parcacigi C2, A tampon kilidini aldi
+[  491.71 ms] C2 <- A tamponundan 4042 tuketti (doluluk: 4/5)
+[  491.72 ms] Is parcacigi C2, A tampon kilidini birakti
+[  491.72 ms] P1 -> A tamponuna 1036 ekledi (doluluk: 5/5)
+[  491.72 ms] Is parcacigi P1, A tampon kilidini birakti
+[  495.38 ms] Is parcacigi P4, B tampon kilidini aldi
+[  495.40 ms] P4 -> B tamponuna 4045 ekledi (doluluk: 1/5)
+[  495.41 ms] Is parcacigi P4, B tampon kilidini birakti
+[  495.43 ms] C4 <- B tamponundan 4045 tuketti (doluluk: 0/5)
+[  495.43 ms] Is parcacigi C4, B tampon kilidini birakti
+[  500.72 ms] Is parcacigi C3, B tampon kilidini aldi
+[  500.75 ms] Is parcacigi P3, B tampon kilidini aldi
+[  500.76 ms] P3 -> B tamponuna 3046 ekledi (doluluk: 1/5)
+[  500.77 ms] Is parcacigi P3, B tampon kilidini birakti
+[  500.78 ms] C5 <- B tamponundan 3046 tuketti (doluluk: 0/5)
+[  500.78 ms] Is parcacigi C5, B tampon kilidini birakti
+[  500.78 ms] [TERS KILIT] C5, B tampon kilidini aldi
+[  501.80 ms] Is parcacigi P2, A tampon kilidini aldi
+[  501.93 ms] Is parcacigi P1, A tampon kilidini aldi
+[  501.95 ms] Is parcacigi C2, A tampon kilidini aldi
+[  501.96 ms] C2 <- A tamponundan 1034 tuketti (doluluk: 4/5)
+[  501.96 ms] Is parcacigi C2, A tampon kilidini birakti
+[  501.97 ms] [TERS KILIT] C1, A tampon kilidini aldi
+[  818.31 ms] [TERS KILIT] C1, A kilidini tutarken B tampon kilidini bekliyor
+[  841.22 ms] [TERS KILIT] C5, B kilidini tutarken A tampon kilidini bekliyor
+[  889.98 ms] [KILITLENME TESPIT EDILDI] Dongusel bekleme: C5(A bekler) -> C1(B bekler) -> C5
+[60025.52 ms] Calisma suresi (60 sn) doldu, is parcaciklari durduruluyor...
+[60025.71 ms] Kilitlenme izleyici durdu
+[60042.14 ms] [TERS KILIT] C5, B tampon kilidini birakti
+[60042.17 ms] Ara tuketici C5 durdu (tuketilen: 26, aktarilan: 25)
+[60042.88 ms] Is parcacigi C4, B tampon kilidini aldi
+[60042.90 ms] Is parcacigi C4, B tampon kilidini birakti
+[60042.95 ms] Tuketici C4 durdu (toplam tuketim: 32)
+[60042.97 ms] Is parcacigi P4, B tampon kilidini aldi
+[60042.97 ms] Is parcacigi P4, B tampon kilidini birakti
+[60042.98 ms] Uretici P4 durdu (toplam uretim: 45)
+[60043.01 ms] Is parcacigi P3, B tampon kilidini aldi
+[60043.01 ms] Is parcacigi P3, B tampon kilidini birakti
+[60043.01 ms] Is parcacigi C3, B tampon kilidini birakti
+[60043.02 ms] Tuketici C3 durdu (toplam tuketim: 33)
+[60043.09 ms] Uretici P3 durdu (toplam uretim: 46)
+[60043.13 ms] [TERS KILIT] C1, A tampon kilidini birakti
+[60043.13 ms] Tuketici C1 durdu (toplam tuketim: 45)
+[60043.15 ms] Is parcacigi P2, A tampon kilidini birakti
+[60043.15 ms] Uretici P2 durdu (toplam uretim: 34)
+[60043.21 ms] Is parcacigi C2, A tampon kilidini aldi
+[60043.22 ms] Is parcacigi C2, A tampon kilidini birakti
+[60043.22 ms] Tuketici C2 durdu (toplam tuketim: 46)
+[60043.48 ms] Is parcacigi P1, A tampon kilidini birakti
+[60043.54 ms] Uretici P1 durdu (toplam uretim: 36)
+
+--- PERFORMANS OZETI ---
+Calisma Suresi         : 60.04 sn
+Toplam Uretilen        : 186
+Toplam Tuketilen       : 182
+Verim (Throughput)     : 3.03 oge/sn
+Ortalama Bekleme Suresi: 945.8179 ms
+Toplam Bloke Suresi    : 179366.39 ms (125 kez, ort: 1434.93 ms)
+Kilitlenme Sayisi      : 1
+------------------------
